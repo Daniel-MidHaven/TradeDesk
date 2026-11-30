@@ -1,5 +1,24 @@
 # log.md (newest entries at the top)
 
+## 2026-11-30 (Mon, 3:38pm New York, market open, closes 4:00pm): close job
+
+- Clock: trading day (calendar open 9:30, close 16:00). Next open Tue 2026-12-01 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,830.85 (down 0.46% today from $9,876.33, prices at 3:38pm), cash $2,824.48. Daily limit (3%) not hit.
+- Bought today: nothing.
+- Sold today: ABBV 6 by its bracket stop (288.61) at 11:30am, filled in 4 parts (288.60 x4, 288.53, 288.56), average 288.58. Paid 302.85, so -$85.61 (-4.71%). Alpaca cancelled its target (331.33) as part of the bracket. Cash $1,092.99 + $1,731.49 = $2,824.48, matches Alpaca.
+- Stops and targets: the 4 remaining positions still have both with Alpaca, gtc, same bracket groups, checked with nested orders (stops held, targets new). Nothing changed.
+
+| Stock | Shares | Paid | Last | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| COST | 1 | 1095.00 | 1086.13 | -$8.88 | 1056.92 | 1171.16 |
+| DIS | 16 | 122.24 | 128.70 | +$103.36 | 116.40 | 133.92 |
+| PG | 11 | 171.68 | 173.30 | +$17.77 | 165.14 | 184.76 |
+| WMT | 15 | 130.69 | 130.32 | -$5.55 | 124.71 | 142.65 |
+
+- Time limit: at tomorrow's open PG (bought 11-17) has held 10 trading days, DIS (11-19) 8, WMT (11-24) 5, COST (11-25) 4. None reaches 30, none to sell.
+- Positions: 4 of 5 slots, 1 free for tomorrow's morning job.
+- Looked wrong: nothing. Closed trades since the start: 0 of 4 wins (KO, PEP, COST, ABBV).
+- Sent the summary with notify.py (Telegram message id 44).
+
 ## 2026-11-30 (Mon, 10:09am New York, market open): post-open job
 
 - Clock: trading day, market open, closes 4:00pm. Next open Tue 2026-12-01 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,801.19 (down 0.76% today from $9,876.33), cash $1,092.99. Daily limit (3%) not hit.
