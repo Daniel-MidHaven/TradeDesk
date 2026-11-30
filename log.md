@@ -1,5 +1,23 @@
 # log.md (newest entries at the top)
 
+## 2026-11-30 (Mon, 10:09am New York, market open): post-open job
+
+- Clock: trading day, market open, closes 4:00pm. Next open Tue 2026-12-01 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,801.19 (down 0.76% today from $9,876.33), cash $1,092.99. Daily limit (3%) not hit.
+- Orders placed today: none (the morning and approve jobs placed nothing, 5 of 5 slots full). No fills today (account activities empty since 11-27). Nothing to cancel.
+- Bought today: nothing, so no stops or targets to move. All 5 positions still have both exits with Alpaca, gtc, same bracket groups (targets new in the open orders; stops held, checked in the nested orders). Nothing changed.
+
+| Stock | Shares | Paid | Now | Unrealized | Stop | Target |
+| --- | --- | --- | --- | --- | --- | --- |
+| ABBV | 6 | 302.85 | 291.03 | -$70.92 | 288.61 (held) | 331.33 (new) |
+| COST | 1 | 1095.00 | 1087.84 | -$7.16 | 1056.92 (held) | 1171.16 (new) |
+| DIS | 16 | 122.24 | 126.92 | +$74.80 | 116.40 (held) | 133.92 (new) |
+| PG | 11 | 171.68 | 172.89 | +$13.31 | 165.14 (held) | 184.76 (new) |
+| WMT | 15 | 130.69 | 129.45 | -$18.60 | 124.71 (held) | 142.65 (new) |
+
+- Time limit: PG (bought 11-17) day 9 of 30, DIS (11-19) day 7, WMT (11-24) day 4, ABBV and COST (11-25) day 3. None to sell.
+- Looked wrong: nothing. Notes: ABBV is 2.42 above its stop (291.03 vs 288.61). WMT is down 2.76% today (129.45, 4.74 above its stop).
+- Sent the summary with notify.py (Telegram message id 43).
+
 ## 2026-11-30 (Mon, 9:19am New York, before the open): approve job
 
 - Mode: alert. The newest morning entry is from today and lists nothing under "Waiting for approval" (5 of 5 slots full), so nothing was checked on Telegram, nothing placed, nothing sent. Stopped here.
