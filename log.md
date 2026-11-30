@@ -1,5 +1,16 @@
 # log.md (newest entries at the top)
 
+## 2026-11-30 (Mon, 8:38am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. Nothing waiting for approval.
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. The run started at 8:38am, before the 9:25am cutoff.
+- Account PA35HKRDP (paper), ACTIVE, value $9,861.31 (pre-market prices), cash $1,092.99. Daily limit: last trading day (Fri 2026-11-27, early close) +0.36% ($9,840.91 to $9,876.33); last full-session day (2026-11-25) -0.06%. Not hit either way.
+- Positions: ABBV 6, COST 1, DIS 16, PG 11, WMT 15 (5 of 5 slots, none free). Open orders: the 5 bracket targets (ABBV 331.33, COST 1171.16, DIS 133.92, PG 184.76, WMT 142.65), gtc, status new; the 5 stops (ABBV 288.61, COST 1056.92, DIS 116.40, PG 165.14, WMT 124.71), gtc, status held, same bracket groups. Matches log.md.
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-11-27): 5 of 30 qualify. DIS, COST and WMT skipped (already held). HD (+15.9% 6-mo, ATR 9.15; Stifel trimmed its target to $320, insider sales) and AAPL (+15.1%, ATR 8.23; no earnings in the news) skipped: no free slot (5 positions max).
+- Time limit: none of the 5 positions is near 30 trading days (PG, the oldest, bought 11-17).
+- Looked wrong: nothing. Note: ABBV pre-market 290.60 is 1.99 above its 288.61 stop.
+- Sent the summary with notify.py (Telegram message id 42).
+
 ## Lessons (weekly review, 2026-11-27, week of 2026-11-23 to 11-27; the next runs read this)
 
 - Week result: account $9,742.88 (Fri 11-20 close) to $9,901.04 (Alpaca now, after Friday's 1:00pm early close): +$158.16, +1.62%. Since the start: $10,000.00 to $9,901.04, -0.99%. Realized this week -$38.85 (1 closed trade). Unrealized +$91.28 on 5 open positions (ABBV -58.68, COST +3.60, DIS +89.28, PG +17.93, WMT +39.15).
