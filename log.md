@@ -1,5 +1,26 @@
 # log.md (newest entries at the top)
 
+## 2026-12-01 (Tue, 10:08am New York, market open): post-open job
+
+- Clock: trading day, market open, closes 4:00pm. Next open Wed 2026-12-02 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,787.69 (down 0.27% today from $9,814.61), cash $1,162.11. Daily limit (3%) not hit.
+- Orders placed today: TSLA bracket (e3be78eb) filled 4 @ 415.58 at 9:35am. Nothing unfilled, nothing to cancel. Cash checks out: 2,824.43 - 1,662.32 = 1,162.11.
+- Stop and target moved to the price paid, using ATR 19.49 from the morning entry. Both moved with replace, same bracket group (e5a2c90c), gtc:
+  - TSLA: stop 415.58 - 38.98 = 376.60 (was 374.75), target 415.58 + 77.96 = 493.54 (was 491.70). New ids: stop 864ec558-da9d-4945-8612-8040f52ce262 (held), target 16797ea0-8da4-4c87-b608-852a210b8947 (new).
+- Other positions: both exits still with Alpaca, gtc, same bracket groups (targets new in the open orders; stops held, checked in the nested orders). Nothing changed.
+
+| Stock | Shares | Paid | Now | Unrealized | Stop | Target |
+| --- | --- | --- | --- | --- | --- | --- |
+| COST | 1 | 1095.00 | 1074.52 | -$20.48 | 1056.92 (held) | 1171.16 (new) |
+| DIS | 16 | 122.24 | 129.17 | +$110.80 | 116.40 (held) | 133.92 (new) |
+| PG | 11 | 171.68 | 172.06 | +$4.18 | 165.14 (held) | 184.76 (new) |
+| TSLA | 4 | 415.58 | 418.54 | +$11.84 | 376.60 (held) | 493.54 (new) |
+| WMT | 15 | 130.69 | 127.84 | -$42.75 | 124.71 (held) | 142.65 (new) |
+
+- Time limit: PG (bought 11-17) day 11 of 30, DIS (11-19) day 9, WMT (11-24) day 6, COST (11-25) day 5, TSLA (12-01) day 0. None to sell.
+- Positions: 5 of 5 slots full.
+- Looked wrong: nothing. Note: WMT is down 1.68% today (127.84, 3.13 above its stop 124.71).
+- Sent the summary with notify.py (Telegram message id 48).
+
 ## 2026-12-01 (Tue, 9:18am New York, before the open): approve job
 
 - Mode: alert. The newest morning entry is from today and lists 1 trade waiting for approval (TSLA, Telegram message id 45).
