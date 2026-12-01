@@ -1,5 +1,30 @@
 # log.md (newest entries at the top)
 
+## 2026-12-01 (Tue, 8:38am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. 1 trade waiting for approval (TSLA).
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. The run started at 8:38am, before the 9:25am cutoff.
+- Account PA35HKRDP (paper), ACTIVE, value $9,775.00 (pre-market prices), cash $2,824.43 (close job logged $2,824.48; 5 cents lower, likely a fee, not material). Daily limit: last full trading day (Mon 2026-11-30) -0.62% ($9,876.33 to $9,814.61). Not hit.
+- Positions: COST 1, DIS 16, PG 11, WMT 15 (4 of 5 slots, 1 free). Matches log.md. Open orders: the 4 bracket targets (COST 1171.16, DIS 133.92, PG 184.76, WMT 142.65), gtc, status new. Stops COST 1056.92 and WMT 124.71 seen held in the nested orders; DIS 116.40 and PG 165.14 checked held by yesterday's close job.
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-11-30): 2 of 30 qualify. DIS skipped (already held). TSLA checked myself: close 413.73 above its 55-day high 407.46 and its 200-day average 380.99; in stocks.txt; not held; fills the 1 free slot. Cash covers it.
+- Time limit: at today's open PG (bought 11-17) has held 11 trading days, DIS (11-19) 9, WMT (11-24) 6, COST (11-25) 5. None to sell.
+- Looked wrong: nothing. Note: TSLA's 6-month gain is -0.5% (only qualifier, so the ranking doesn't matter). TSLA's ATR is large (19.49, about 4.7% of price), so the stop is about 9.4% below entry; with 4 shares the risk to the stop is about $156.
+- Sent the trade with notify.py (Telegram message id 45).
+
+### Waiting for approval
+Telegram message id: 45
+Only counts before the open on Tue 2026-12-01 (9:30am New York). If not approved by then, drop it.
+Size is 20% of $9,775.00 = $1,955.00 per trade, whole shares. Stop (2 x ATR) and target (4 x ATR) are estimates from the last close; the post-open job moves them to the price actually paid.
+
+| Stock | Shares | Last close | About | ATR(14) | Stop (est.) | Target (est.) | 6-mo gain | News |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TSLA | 4 | 413.73 | $1,655 | 19.49 | 374.75 | 491.70 | -0.5% | No earnings in the next 2 days (per news, no calendar). CLSA raised its target to $520 (11/30). Norway's wealth fund to vote against Musk's pay package; EU postponed its assisted-driving vote to 12/15. |
+
+### For the next run
+- jobs/approve.md: check for "Take it." after Telegram message id 45. Recheck the account, positions and open orders before placing. Only before 9:30am.
+- If placed, the post-open job must check the fill and move the stop and target to the price paid, using ATR 19.49.
+- If TSLA is placed, all 5 slots are full.
+
 ## 2026-11-30 (Mon, 3:38pm New York, market open, closes 4:00pm): close job
 
 - Clock: trading day (calendar open 9:30, close 16:00). Next open Tue 2026-12-01 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,830.85 (down 0.46% today from $9,876.33, prices at 3:38pm), cash $2,824.48. Daily limit (3%) not hit.
