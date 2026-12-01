@@ -1,5 +1,20 @@
 # log.md (newest entries at the top)
 
+## 2026-12-01 (Tue, 9:18am New York, before the open): approve job
+
+- Mode: alert. The newest morning entry is from today and lists 1 trade waiting for approval (TSLA, Telegram message id 45).
+- Clock: today is a trading day, market closed, opens 9:30am New York. Checked at 9:18am.
+- `python3 check_approval.py --after-message-id 45` printed APPROVED.
+- Rechecked: account PA35HKRDP (paper), ACTIVE, value $9,774.51, cash $2,824.43. Positions COST 1, DIS 16, PG 11, WMT 15 (4 of 5, TSLA not held). Open orders: the 4 bracket targets (COST 1171.16, DIS 133.92, PG 184.76, WMT 142.65), gtc, new; no TSLA order. Matches log.md. Daily limit: last full trading day (Mon 2026-11-30) -0.62% ($9,876.33 to $9,814.61), not hit. TSLA fills the 1 free slot; about $1,655, within the cash.
+- Placed 1 bracket order, buy at the market, time in force gtc, for the open (shares, stop and target from the morning entry):
+
+| Stock | Shares | Stop | Target | Order id | Status |
+| --- | --- | --- | --- | --- | --- |
+| TSLA | 4 | 374.75 | 491.70 | e3be78eb-f278-411a-ab76-cfb9f2de269a | pending_new (stop and target legs held) |
+
+- Sent the summary with notify.py (Telegram message id 47).
+- For the post-open job: check the fill and move the stop (2 x ATR) and target (4 x ATR) to the price paid, using ATR 19.49. Once filled, 5 of 5 slots are full.
+
 ## 2026-12-01 (Tue, 8:38am New York, before the open): morning job
 
 - Mode: alert. Nothing placed. 1 trade waiting for approval (TSLA).
