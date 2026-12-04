@@ -1,5 +1,32 @@
 # log.md (newest entries at the top)
 
+## Lessons (weekly review, 2026-12-04, week of 2026-11-30 to 12-04; the next runs read this)
+
+- Week result: account $9,876.33 (Fri 11-27 close) to $9,828.53 (Alpaca, after Friday's close): -$47.80, -0.48%. Since the start: $10,000.00 to $9,828.53, -1.71%. Realized this week -$85.61 (1 closed trade). Unrealized +$104.44 on 5 open positions (COST +9.00, DIS +122.56, PG +46.20, TSLA -16.32, WMT -57.00).
+- Closed trades this week (from Alpaca fills): 1, a stop, 0 wins.
+  - ABBV 6: paid 302.85 (11/25), sold 288.58 avg (11/30 11:30am, stop 288.61): -$85.61, -4.71%. ABBV closed at about 284.77 the next day, so the stop cut the loss before a further drop.
+- Bought this week: TSLA 4 @ 415.58 avg (12/01, 3 fills 9:31-9:35am).
+- Backtest expects (breakout, closed trades): 5-year trades.csv 378 trades, 44.7% wins, avg win +7.99%, avg loss -4.73%. One-year replay 83 trades, 38.6% wins, avg win +8.56%, avg loss -4.79%.
+  - This week: 0 of 1 wins, avg loss -4.71% (right at the backtest's average loss). Since the start: 0 of 4 wins (KO, PEP, COST, ABBV), avg loss -4.02%, avg win n/a.
+  - Four losses in a row happens about 9-14% of the time at a 39-45% win rate. Unlucky but still not evidence against the rule. The losses stay at or below the backtest's average loss. No win has closed yet; DIS (+6.3%, 129.90 vs target 133.92) is the closest.
+- Fills vs plan (morning plan = last close; backtest buys at the next open; open is the IEX daily bar, approximate):
+  - TSLA: planned at the last close 413.73, paid 415.58 (+0.45%). IEX open 417.91, so the fill was 0.56% BELOW the open, the first buy this month to fill under the open. Across 9 buys the fill is now about +0.23% above the open on average (was +0.33% over 8). Still a small cost compared with the backtest; keep watching.
+  - Stop fill: ABBV 288.58 avg vs stop 288.61 (-0.03), intraday, no gap. No slippage worth noting.
+  - The post-open job moved TSLA's stop and target to the price paid (376.60 / 493.54) the same morning, as designed.
+- Concentration: 3 of 5 open positions are still consumer staples (PG, COST, WMT). WMT spent the week 1.4-3.5 above its stop. See the sector-cap proposal (11-20), still open.
+- Volatility: TSLA's 2 x ATR stop is about 9.4% below entry vs about 4-5% for the others. The 20% size rule doesn't scale by ATR, so TSLA carries about $156 of risk to its stop vs $60-120 for the others. Allowed by rules.md; noted only.
+- Full slots: 5 of 5 slots were full from 12/01. TSLA, DIS and PG qualified again on later mornings and were skipped as already held. Working as the rules say.
+- Time limit: PG (bought 11-17), the oldest, reaches 30 trading days around 12-30. Nothing near it yet.
+- Process: every job ran on schedule all week. All brackets were with Alpaca at every check (stops held, targets gtc). Fills, cash and positions matched log.md every day. The approval flow worked once (TSLA, 12/01).
+
+## Proposed changes (weekly review 2026-12-04; the user decides; any change is backtested first; rules.md not edited)
+
+- No new rule change this week. Four closed trades, all losses, are still too few to judge the rule (about a 1-in-8 run of bad luck at the backtest's win rate).
+- Still open from 11-20 and 11-27: the sector cap (at most 2 open positions per sector) and adding about +0.2-0.3% to entry prices in the backtest. Both still need a sector list for the 30 stocks and a run over trades.csv's 5 years before deciding.
+- Worth a look in that same backtest (no rule change proposed): sizing by risk (for example the same dollar risk to the stop per trade) instead of a flat 20%, since TSLA's wide ATR makes it about twice the risk of a staples position.
+
+- Weekly review summary sent with notify.py (Telegram message id 59). Nothing placed, changed or cancelled.
+
 ## 2026-12-04 (Fri, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: trading day, closes 4:00pm. Next open Mon 2026-12-07 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,824.96 (down 0.28% today from $9,852.85, prices at 3:37pm), cash $1,162.10. Daily limit (3%) not hit.
