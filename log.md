@@ -1,5 +1,19 @@
 # log.md (newest entries at the top)
 
+## 2026-12-04 (Fri, 8:38am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. Nothing waiting for approval.
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. The run started at 8:38am, before the 9:25am cutoff.
+- Account PA35HKRDP (paper), ACTIVE, value $9,896.24 (pre-market prices), cash $1,162.10. Daily limit: last full trading day (Thu 2026-12-03) -0.17% ($9,869.47 to $9,852.85). Not hit.
+- Positions: COST 1, DIS 16, PG 11, TSLA 4, WMT 15 (5 of 5 slots, none free). Matches log.md. Open orders: the 5 bracket targets (COST 1171.16, DIS 133.92, PG 184.76, TSLA 493.54, WMT 142.65), gtc, status new; the 5 stops (COST 1056.92, DIS 116.40, PG 165.14, TSLA 376.60, WMT 124.71), gtc, status held, same bracket groups (checked in the full sell order list).
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-03): 2 of 30 qualify, PG and TSLA. Both skipped (already held). No free slot anyway.
+- Time limit: at today's open PG (bought 11-17) has held 14 trading days, DIS (11-19) 12, WMT (11-24) 9, COST (11-25) 8, TSLA (12-01) 3. None to sell.
+- Looked wrong: nothing. Notes: WMT pre-market 127.33 is 2.62 above its 124.71 stop. DIS pre-market 131.02 is 2.90 below its 133.92 target.
+- Sent the summary with notify.py (Telegram message id 56).
+
+### For the next run
+- jobs/approve.md: nothing waiting for approval today.
+
 ## 2026-12-03 (Thu, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: trading day, closes 4:00pm. Next open Fri 2026-12-04 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,849.87 (down 0.20% today from $9,869.47, prices at 3:37pm), cash $1,162.10. Daily limit (3%) not hit.
