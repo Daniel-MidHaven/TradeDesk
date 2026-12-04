@@ -1,5 +1,25 @@
 # log.md (newest entries at the top)
 
+## 2026-12-04 (Fri, 3:37pm New York, market open, closes 4:00pm): close job
+
+- Clock: trading day, closes 4:00pm. Next open Mon 2026-12-07 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,824.96 (down 0.28% today from $9,852.85, prices at 3:37pm), cash $1,162.10. Daily limit (3%) not hit.
+- Bought today: nothing (no fills today, no orders submitted today).
+- Sold today: nothing.
+- Stops and targets: all 5 positions still have both with Alpaca, gtc, same bracket groups, checked with nested orders (stops held, targets new). Nothing changed.
+
+| Stock | Shares | Paid | Last | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| COST | 1 | 1095.00 | 1103.58 | +$8.58 | 1056.92 | 1171.16 |
+| DIS | 16 | 122.24 | 129.93 | +$123.04 | 116.40 | 133.92 |
+| PG | 11 | 171.68 | 176.16 | +$49.28 | 165.14 | 184.76 |
+| TSLA | 4 | 415.58 | 410.16 | -$21.68 | 376.60 | 493.54 |
+| WMT | 15 | 130.69 | 126.80 | -$58.35 | 124.71 | 142.65 |
+
+- Time limit: at the next open (Mon 12-07) PG (bought 11-17) has held 15 trading days, DIS (11-19) 13, WMT (11-24) 10, COST (11-25) 9, TSLA (12-01) 4. None reaches 30, none to sell.
+- Positions: 5 of 5 slots full.
+- Looked wrong: nothing. Notes: TSLA down 3.44% today, 410.16 is 33.56 above its stop 376.60. WMT 126.80 is 2.09 above its stop 124.71. DIS 129.93 is 3.99 below its target 133.92.
+- Sent the summary with notify.py (Telegram message id 58).
+
 ## 2026-12-04 (Fri, 10:10am New York, market open): post-open job
 
 - Clock: trading day, market open, closes 4:00pm. Next open Mon 2026-12-07 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,887.15 (up 0.35% today from $9,852.85), cash $1,162.10. Daily limit (3%) not hit.
