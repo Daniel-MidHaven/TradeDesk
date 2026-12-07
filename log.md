@@ -1,5 +1,26 @@
 # log.md (newest entries at the top)
 
+## 2026-12-07 (Mon, 10:09am New York, market open): post-open job
+
+- Clock: trading day, market open, closes 4:00pm. Next open Tue 2026-12-08 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,679.53 (down 1.49% today from $9,826.30), cash $2,606.55. Daily limit (3%) not hit.
+- Orders placed today: none by the desk (nothing was waiting for approval). Nothing to check, cancel or move.
+- Sold today (Alpaca's bracket stop, not the desk): TSLA 4, stop 376.60 triggered at the open (target 493.54 cancelled by Alpaca at 9:30:01, checked: status canceled), filled 4 @ 361.1125 avg at 9:36am. Paid 415.58 (12/01): -$217.87, -13.11%. Gap slippage: 15.49 per share below the stop (-$61.95 vs the planned stop loss of -$155.92). Cash checks: $1,162.10 + $1,444.45 = $2,606.55, matches Alpaca.
+- Bought today: nothing, so no stops or targets to move.
+- Stops and targets: the 4 remaining positions still have both with Alpaca, gtc, same bracket groups (stops held, targets new, checked in the full per-symbol sell order list). Nothing changed.
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| COST | 1 | 1095.00 | 1112.31 | +$17.31 | 1056.92 | 1171.16 |
+| DIS | 16 | 122.24 | 131.99 | +$156.00 | 116.40 | 133.92 |
+| PG | 11 | 171.68 | 177.23 | +$61.05 | 165.14 | 184.76 |
+| WMT | 15 | 130.69 | 126.62 | -$61.05 | 124.71 | 142.65 |
+
+- Time limit: at today's open PG (bought 11-17) had held 15 trading days, the oldest. None reaches 30, nothing to sell.
+- Positions: 4 of 5 slots, 1 free for tomorrow's scan.
+- Looked wrong: nothing. Positions, orders and cash match log.md plus the TSLA stop fill. Notes: WMT 126.62 is 1.91 above its stop. DIS 131.99 is 1.93 below its target.
+- Since the start: 0 of 5 closed trades won (KO, PEP, COST, ABBV, TSLA). TSLA is the biggest loss so far and the first with real gap slippage; for the weekly review (sizing by risk proposal from 12-04).
+- Sent the summary with notify.py (Telegram message id 61).
+
 ## 2026-12-07 (Mon, 9:17am New York, before the open): approve job
 
 - Nothing waiting for approval in today's morning entry (8:38am), so nothing to check and nothing placed. Clock: trading day, market closed, opens 9:30am.
