@@ -1,5 +1,19 @@
 # log.md (newest entries at the top)
 
+## 2026-12-07 (Mon, 8:38am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. Nothing waiting for approval.
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. The run started at 8:38am, before the 9:25am cutoff.
+- Account PA35HKRDP (paper), ACTIVE, value $9,739.84 (pre-market prices), cash $1,162.10. Daily limit: last full trading day (Fri 2026-12-04) -0.27% ($9,852.85 to $9,826.30). Not hit.
+- Positions: COST 1, DIS 16, PG 11, TSLA 4, WMT 15 (5 of 5 slots, none free). Matches log.md. Open orders: the 5 bracket targets (COST 1171.16, DIS 133.92, PG 184.76, TSLA 493.54, WMT 142.65), gtc, status new; the 5 stops (COST 1056.92, DIS 116.40, PG 165.14, TSLA 376.60, WMT 124.71), gtc, status held, same bracket groups (checked in the full sell order list).
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-04): 3 of 30 qualify: PG (+21.7% 6-mo), COST (+17.3%), MCD (+3.2%, close 284.64, ATR 5.86). PG and COST skipped (already held). MCD skipped: no free slot (5 of 5).
+- Looked wrong: nothing in the account. Note: TSLA is 375.21 pre-market (-8.6% from 410.65), BELOW its stop 376.60. The stop is held with Alpaca and will likely trigger at the open (gap risk: the fill may be below 376.60). Scanner news: no single reason found (Jefferies target raise to $435, Austin robotaxi expansion, a California tentative ruling on Fremont factory discrimination).
+
+### For the next run
+- approve job: nothing waiting for approval, nothing to check.
+- Sent the summary with notify.py (Telegram message id 60).
+- post-open job: check whether TSLA's stop filled and at what price; if so, its target leg should be cancelled by Alpaca (check), and one slot is free for tomorrow's scan. MCD qualified today but could not be taken (no free slot); it is not carried over, the next scan decides.
+
 ## Lessons (weekly review, 2026-12-04, week of 2026-11-30 to 12-04; the next runs read this)
 
 - Week result: account $9,876.33 (Fri 11-27 close) to $9,828.53 (Alpaca, after Friday's close): -$47.80, -0.48%. Since the start: $10,000.00 to $9,828.53, -1.71%. Realized this week -$85.61 (1 closed trade). Unrealized +$104.44 on 5 open positions (COST +9.00, DIS +122.56, PG +46.20, TSLA -16.32, WMT -57.00).
