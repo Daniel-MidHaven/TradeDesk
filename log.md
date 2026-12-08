@@ -1,5 +1,30 @@
 # log.md (newest entries at the top)
 
+## 2026-12-08 (Tue, 8:37am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. 1 trade waiting for approval (MA).
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. The run started at 8:37am, before the 9:25am cutoff.
+- Account PA35HKRDP (paper), ACTIVE, value $9,643.80 (pre-market prices), cash $2,606.51. Cash is $0.04 below the close job's $2,606.55: the CAT fee ($0.01) and REG fee ($0.03) for yesterday's TSLA sale, checked in account activities. Daily limit: last full trading day (Mon 2026-12-07) -1.69% ($9,826.30 to $9,660.55). Not hit.
+- Positions: COST 1, DIS 16, PG 11, WMT 15 (4 of 5 slots, 1 free). Matches log.md. Open orders: the 4 bracket targets (COST 1171.16, DIS 133.92, PG 184.76, WMT 142.65), gtc, status new; the 4 stops (COST 1056.92, DIS 116.40, PG 165.14, WMT 124.71), gtc, status held, same bracket groups (checked in the full per-symbol sell order list).
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-07, no warnings): 3 of 30 qualify: MA (+39.3% 6-mo), DIS (+35.5%), PG (+23.5%). DIS and PG skipped (already held). MA takes the 1 free slot.
+- Size: 20% of $9,643.80 = $1,928.76, whole shares at the last close 674.55 = 2 shares.
+- Looked wrong: nothing.
+
+### Waiting for approval
+Telegram message id: 63
+Only counts before the open on Tue 2026-12-08 (9:30am New York). If not approved by then, drop it.
+Stop and target are estimates from the last close; the post-open job moves them to the price actually paid.
+
+| Stock | Shares | Last close | About | ATR(14) | Stop (est.) | Target (est.) | 6-mo gain | News |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | 2 | 674.55 | $1,349 | 13.81 | 646.94 | 729.77 | +39.3% | No earnings found in the news (news feed only, not an earnings calendar). TD Cowen raised its target to $781 (12/07); KBW to $780 (12/03). |
+
+### For the next run
+- jobs/approve.md: check for "Take it." after Telegram message id 63. Recheck the account, positions and open orders before placing. Only before 9:30am. Place MA 2 as a bracket order (market buy, gtc), stop 646.94, target 729.77.
+- If placed, the post-open job must check the fill and move the stop and target to the price paid (2 x and 4 x ATR 13.81).
+- MA is a financial (payments), not a consumer staple; the open book stays 3 staples (PG, COST, WMT) + DIS.
+- Notes: WMT closed 125.72, 1.01 above its stop 124.71. DIS closed 132.94, 0.98 below its target 133.92.
+
 ## 2026-12-07 (Mon, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: trading day, closes 4:00pm. Next open Tue 2026-12-08 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,656.83 (down 1.72% today from $9,826.30, prices at 3:37pm), cash $2,606.55. Daily limit (3%) not hit.
