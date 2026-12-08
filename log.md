@@ -1,5 +1,25 @@
 # log.md (newest entries at the top)
 
+## 2026-12-08 (Tue, 10:08am New York, market open): post-open job
+
+- Clock: trading day, market open, closes 4:00pm. Next open Wed 2026-12-09 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,672.23 (up 0.12% today from $9,660.55), cash $1,257.02. Daily limit (3%) not hit.
+- Orders placed today: MA 2 bracket (d9cc6445-f7c5-47ce-b809-8b2387b9ce6b), FILLED 2 @ 674.745 at 9:32am. Planned at the last close 674.55 (+0.03%). Cash check: $2,606.51 - $1,349.49 = $1,257.02, matches Alpaca.
+- Moved MA's exits to the price paid (ATR 13.81 from the morning entry): stop 674.745 - 27.62 = 647.13 (was 646.94), target 674.745 + 55.24 = 729.99 (was 729.77). Both replaced in place, checked: stop eb162fbe-401c-4305-ba7e-841a51789fda 647.13 held, target deb77990-3e24-4d52-b6e8-a85c230d59ee 729.99 new, gtc, same bracket group; old legs show replaced.
+- Sold today: nothing. Stops and targets for the other 4 positions unchanged, gtc, same bracket groups (stops held, targets new, checked in the full per-symbol sell order list).
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| COST | 1 | 1095.00 | 1089.24 | -$5.77 | 1056.92 | 1171.16 |
+| DIS | 16 | 122.24 | 133.30 | +$176.96 | 116.40 | 133.92 |
+| MA | 2 | 674.745 | 676.05 | +$2.61 | 647.13 | 729.99 |
+| PG | 11 | 171.68 | 177.05 | +$59.07 | 165.14 | 184.76 |
+| WMT | 15 | 130.69 | 126.24 | -$66.83 | 124.71 | 142.65 |
+
+- Time limit: at today's open PG (bought 11-17) had held 16 trading days, the oldest. None reaches 30, nothing to sell.
+- Positions: 5 of 5 slots, none free.
+- Looked wrong: nothing. Positions, orders and cash match log.md plus the MA fill. Notes: DIS 133.30 is 0.62 below its target 133.92. WMT 126.24 is 1.53 above its stop 124.71.
+- Sent the summary with notify.py (Telegram message id 66).
+
 ## 2026-12-08 (Tue, 9:17am New York, before the open): approve job
 
 - Mode: alert. The newest morning entry is from today and lists 1 trade waiting for approval (MA, Telegram message id 63).
