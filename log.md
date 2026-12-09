@@ -1,5 +1,24 @@
 # log.md (newest entries at the top)
 
+## 2026-12-09 (Wed, 3:37pm New York, market open, closes 4:00pm): close job
+
+- Clock: trading day, closes 4:00pm. Next open Thu 2026-12-10 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,613.06 (down 0.58% today from $9,669.38, prices at 3:37pm), cash $3,127.01. Daily limit (3%) not hit.
+- Bought today: nothing (no buy fills, no orders submitted by the desk today).
+- Sold today: WMT 15 by Alpaca's bracket stop (124.71) at 10:31am, after the post-open job: order 5a68b8db-de98-4087-818a-be5949607385, filled 15 @ 124.6667 avg (1 @ 124.68, 11 @ 124.67, 3 @ 124.65). Paid 130.69 (11/24): -$90.35, -4.61%. Slippage 0.04 per share below the stop (-$0.65). Target 142.65 (8ac30b48-dd0c-47a2-8ccb-4ff4e12dd04f) cancelled by Alpaca at 10:31am, checked: status canceled. Cash check: $1,257.01 + $1,870.00 = $3,127.01, matches Alpaca.
+- Stops and targets: the 4 remaining positions still have both with Alpaca, gtc, same bracket groups (stops held, targets new, checked in the full per-symbol sell order list). Nothing changed.
+
+| Stock | Shares | Paid | Last | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| COST | 1 | 1095.00 | 1080.70 | -$14.30 | 1056.92 | 1171.16 |
+| DIS | 16 | 122.24 | 132.165 | +$158.80 | 116.40 | 133.92 |
+| MA | 2 | 674.745 | 675.375 | +$1.26 | 647.13 | 729.99 |
+| PG | 11 | 171.68 | 176.36 | +$51.48 | 165.14 | 184.76 |
+
+- Time limit: at the next open (Thu 12-10) PG (bought 11-17) has held 18 trading days, DIS (11-19) 16, COST (11-25) 12, MA (12-08) 2. None reaches 30, none to sell.
+- Positions: 4 of 5 slots, 1 free for tomorrow's scan.
+- Looked wrong: nothing. Positions, orders and cash match log.md plus the WMT stop fill. Notes: DIS 132.165 is 1.76 below its target 133.92.
+- Sent the summary with notify.py (Telegram message id 70).
+
 ## 2026-12-09 (Wed, 10:08am New York, market open): post-open job
 
 - Clock: trading day, market open, closes 4:00pm. Next open Thu 2026-12-10 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,650.22 (down 0.20% today from $9,669.38), cash $1,257.01. Daily limit (3%) not hit.
