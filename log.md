@@ -1,5 +1,21 @@
 # log.md (newest entries at the top)
 
+## 2026-12-09 (Wed, 8:37am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. Nothing waiting for approval: no free slots.
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. The run started at 8:37am, before the 9:25am cutoff.
+- Account PA35HKRDP (paper), ACTIVE, value $9,675.08 (pre-market prices), cash $1,257.01. Cash is $0.01 below the close job's $1,257.02: the CAT fee for yesterday's MA buy, checked in account activities. Daily limit: last full trading day (Tue 2026-12-08) +0.09% ($9,660.55 to $9,669.38). Not hit.
+- Positions: COST 1, DIS 16, MA 2, PG 11, WMT 15 (5 of 5 slots, none free). Matches log.md. Open orders: the 5 bracket targets (COST 1171.16, DIS 133.92, MA 729.99, PG 184.76, WMT 142.65), gtc, status new; the 5 stops (COST 1056.92, DIS 116.40, MA 647.13, PG 165.14, WMT 124.71), gtc, status held, same bracket groups (checked in the full per-symbol sell order list).
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-08, no warnings): 4 of 30 qualify: MA (+37.2% 6-mo), V (+35.1%), DIS (+35.0%), PG (+20.8%). MA, DIS and PG skipped (already held). V skipped: 5 of 5 positions, no free slot (V close 437.47, ATR 8.30, no earnings in the news feed).
+- Mode check: the scanner flagged a possible auto/alert conflict in the log. Not a conflict: the newer 2026-11-16 entry switched the mode back to alert, matching rules.md.
+- Looked wrong: nothing.
+- Time limit: at today's open PG (bought 11-17) has held 17 trading days, the oldest. None reaches 30.
+- Sent the summary with notify.py (Telegram message id 68).
+
+### For the next run
+- Nothing waiting for approval; jobs/approve.md has nothing to place.
+- Notes: DIS closed 133.07, 0.85 below its target 133.92. WMT closed 126.31, 1.60 above its stop 124.71. V qualifies but the book is full; if a slot frees up, it needs to qualify again in a later scan.
+
 ## 2026-12-08 (Tue, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: trading day, closes 4:00pm. Next open Wed 2026-12-09 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,665.26 (up 0.05% today from $9,660.55, prices at 3:37pm), cash $1,257.02. Daily limit (3%) not hit.
