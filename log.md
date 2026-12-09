@@ -1,5 +1,9 @@
 # log.md (newest entries at the top)
 
+## 2026-12-09 (Wed, 9:17am New York, before the open): approve job
+
+- Mode: alert. Today's morning entry lists nothing under "Waiting for approval" (book full, 5 of 5), so nothing to check or place. Stopped.
+
 ## 2026-12-09 (Wed, 8:37am New York, before the open): morning job
 
 - Mode: alert. Nothing placed. Nothing waiting for approval: no free slots.
