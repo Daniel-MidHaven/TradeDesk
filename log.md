@@ -1,5 +1,25 @@
 # log.md (newest entries at the top)
 
+## 2026-12-09 (Wed, 10:08am New York, market open): post-open job
+
+- Clock: trading day, market open, closes 4:00pm. Next open Thu 2026-12-10 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,650.22 (down 0.20% today from $9,669.38), cash $1,257.01. Daily limit (3%) not hit.
+- Orders placed today: none (morning job had no free slot, approve job had nothing to place; no orders submitted since yesterday's close). No fills to check, nothing to cancel.
+- Bought today: nothing, so no exits to move. Sold today: nothing.
+- Stops and targets: all 5 positions still have both with Alpaca, gtc, same bracket groups (stops held, targets new, checked in the full per-symbol sell order list). Nothing changed.
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| COST | 1 | 1095.00 | 1080.19 | -$14.82 | 1056.92 | 1171.16 |
+| DIS | 16 | 122.24 | 133.29 | +$176.72 | 116.40 | 133.92 |
+| MA | 2 | 674.745 | 678.64 | +$7.79 | 647.13 | 729.99 |
+| PG | 11 | 171.68 | 176.78 | +$56.10 | 165.14 | 184.76 |
+| WMT | 15 | 130.69 | 125.24 | -$81.75 | 124.71 | 142.65 |
+
+- Time limit: at today's open PG (bought 11-17) had held 17 trading days, the oldest. None reaches 30, nothing to sell.
+- Positions: 5 of 5 slots, none free.
+- Looked wrong: nothing. Positions, orders and cash match log.md. Notes: WMT 125.24 is 0.53 above its stop 124.71. DIS 133.29 is 0.63 below its target 133.92.
+- Sent the summary with notify.py (Telegram message id 69).
+
 ## 2026-12-09 (Wed, 9:17am New York, before the open): approve job
 
 - Mode: alert. Today's morning entry lists nothing under "Waiting for approval" (book full, 5 of 5), so nothing to check or place. Stopped.
