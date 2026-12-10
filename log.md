@@ -1,5 +1,25 @@
 # log.md (newest entries at the top)
 
+## 2026-12-10 (Thu, 3:37pm New York, market open, closes 4:00pm): close job
+
+- Clock: trading day, closes 4:00pm. Next open Fri 2026-12-11 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,539.20 (down 0.99% today from $9,634.16, prices at 3:37pm), cash $1,382.25. Daily limit (3%) not hit.
+- Bought today: V 4 @ 436.1775 avg (2 @ 434.96, 1 @ 436.79, 1 @ 438.00, 9:30-9:33am), order 102f8667-4a2c-4941-b48d-4028d3df35b0. Already logged by the approve and post-open jobs. No other buy fills.
+- Sold today: nothing (no sell fills in account activities).
+- Stops and targets: all 5 positions still have both with Alpaca, gtc, same bracket groups (stops held, targets new, checked in the full per-symbol sell order list). Nothing changed.
+
+| Stock | Shares | Paid | Last | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| COST | 1 | 1095.00 | 1072.80 | -$22.20 | 1056.92 | 1171.16 |
+| DIS | 16 | 122.24 | 132.805 | +$169.04 | 116.40 | 133.92 |
+| MA | 2 | 674.745 | 662.87 | -$23.75 | 647.13 | 729.99 |
+| PG | 11 | 171.68 | 174.11 | +$26.73 | 165.14 | 184.76 |
+| V | 4 | 436.1775 | 429.58 | -$26.39 | 419.80 | 468.94 |
+
+- Time limit: at the next open (Fri 12-11) PG (bought 11-17) has held 19 trading days, DIS (11-19) 17, COST (11-25) 13, MA (12-08) 3, V (12-10) 1. None reaches 30, none to sell.
+- Positions: 5 of 5 slots, none free.
+- Looked wrong: nothing. Positions, orders and cash match log.md. Notes: DIS 132.805 is 1.12 below its target 133.92. V 429.58 is 9.78 above its stop 419.80.
+- Sent the summary with notify.py (Telegram message id 75).
+
 ## 2026-12-10 (Thu, 10:07am New York, market open): post-open job
 
 - Clock: trading day, market open, closes 4:00pm. Next open Fri 2026-12-11 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,563.09 (down 0.74% today from $9,634.16), cash $1,382.25. Daily limit (3%) not hit.
