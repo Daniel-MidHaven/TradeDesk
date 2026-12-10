@@ -1,5 +1,22 @@
 # log.md (newest entries at the top)
 
+## 2026-12-10 (Thu, 9:17am New York, before the open): approve job
+
+- Mode: alert. The newest morning entry is from today and lists 1 trade waiting for approval (V, Telegram message id 71).
+- Clock: today is a trading day, market closed, opens 9:30am New York. Checked at 9:17am.
+- `python3 check_approval.py --after-message-id 71` printed APPROVED.
+- Rechecked: account PA35HKRDP (paper), ACTIVE, value $9,587.18 (pre-market prices), cash $3,126.96 (same as the morning job). Daily limit: last full trading day (Wed 2026-12-09) -0.36% ($9,669.38 to $9,634.16), not hit. Positions: COST 1, DIS 16, MA 2, PG 11 (4 of 5, matches log.md). V not held, no V orders. Open orders: the 4 bracket targets (new) and 4 stops (held), gtc, same prices and bracket groups as the morning entry (checked in the full per-symbol sell order list). 1 new position makes 5 of 5. About $1,759, within the cash.
+- Placed 1 bracket order, buy at the market, time in force gtc, for the open (stop and target from the morning entry):
+
+| Stock | Shares | Stop | Target | Order id | Status |
+| --- | --- | --- | --- | --- | --- |
+| V | 4 | 423.35 | 472.46 | 102f8667-4a2c-4941-b48d-4028d3df35b0 | pending_new |
+
+- Legs: stop c7707af1-a725-4bab-b1d9-40dd1fcd76fc (held), target 415cdb74-55ba-45d2-98c7-46657ebb329a (held), group 7e6a8489-eee1-49c2-9cf5-8fd5457b672f.
+- Sent the summary with notify.py (Telegram message id 73).
+- Looked wrong: nothing.
+- For the post-open job: check the fill and move the stop (2 x ATR) and target (4 x ATR) to the price paid, using ATR 8.19.
+
 ## 2026-12-10 (Thu, 8:37am New York, before the open): morning job
 
 - Mode: alert. Nothing placed. 1 trade waiting for approval (V).
