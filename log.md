@@ -1,5 +1,32 @@
 # log.md (newest entries at the top)
 
+## 2026-12-10 (Thu, 8:37am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. 1 trade waiting for approval (V).
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. The run started at 8:37am, before the 9:25am cutoff.
+- Account PA35HKRDP (paper), ACTIVE, value $9,589.91 (pre-market prices), cash $3,126.96. Cash is $0.05 below the close job's $3,127.01: the CAT ($0.01) and REG ($0.04) fees for yesterday's WMT sale, checked in account activities. Daily limit: last full trading day (Wed 2026-12-09) -0.36% ($9,669.38 to $9,634.16). Not hit.
+- Positions: COST 1, DIS 16, MA 2, PG 11 (4 of 5 slots, 1 free). Matches log.md. Open orders: the 4 bracket targets (COST 1171.16, DIS 133.92, MA 729.99, PG 184.76), gtc, status new; the 4 stops (COST 1056.92, DIS 116.40, MA 647.13, PG 165.14), gtc, status held, same bracket groups (checked in the full per-symbol sell order list).
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-09, no warnings; rerun by the main session, same table): 3 of 30 qualify: V (+36.7% 6-mo), DIS (+36.1%), CSCO (+2.3%). DIS skipped (already held). V takes the 1 free slot (biggest 6-month gain). CSCO skipped: no second free slot (close 120.57, ATR 4.43).
+- Size: 20% of $9,589.91 = $1,917.98, whole shares: V 4 shares (about $1,758.88). Cash $3,126.96 covers it.
+- News (Alpaca feed): V no earnings in the next 2 days, only routine partnership items. The feed not listing earnings is not proof of the earnings calendar.
+- Note: the scanner reported a stray non-table line at the end of its scan output. The main session's own run of scan.py printed no such line and scan.py contains no such text; ignored, nothing acted on.
+- Looked wrong: nothing.
+- Time limit: at today's open PG (bought 11-17) has held 18 trading days, the oldest. None reaches 30.
+
+### Waiting for approval
+Telegram message id: 71
+Only counts before the open on Thu 2026-12-10 (9:30am New York). If not approved by then, drop it.
+Stop (2 x ATR) and target (4 x ATR) are estimates from the last close; the post-open job moves them to the price actually paid.
+
+| Stock | Shares | Last close | About | ATR(14) | Stop (est.) | Target (est.) | 6-mo gain | News |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| V | 4 | 439.72 | $1,759 | 8.19 | 423.35 | 472.46 | +36.7% | No earnings in the next 2 days. Routine partnership news (Karta, HopeGoo, Airwallex, AI payments pilot). |
+
+### For the next run
+- jobs/approve.md: check for "Take it." after Telegram message id 71. Recheck the account, positions and open orders before placing. Only before 9:30am. Bracket order: buy 4 V at the market, gtc, stop 423.35, target 472.46.
+- If placed, the post-open job must check the fill and move the stop and target to the price paid, using ATR 8.19.
+- Notes: DIS closed 133.17, 0.75 below its target 133.92.
+
 ## 2026-12-09 (Wed, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: trading day, closes 4:00pm. Next open Thu 2026-12-10 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,613.06 (down 0.58% today from $9,669.38, prices at 3:37pm), cash $3,127.01. Daily limit (3%) not hit.
