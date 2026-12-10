@@ -1,5 +1,27 @@
 # log.md (newest entries at the top)
 
+## 2026-12-10 (Thu, 10:07am New York, market open): post-open job
+
+- Clock: trading day, market open, closes 4:00pm. Next open Fri 2026-12-11 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,563.09 (down 0.74% today from $9,634.16), cash $1,382.25. Daily limit (3%) not hit.
+- Orders placed today: V bracket 102f8667-4a2c-4941-b48d-4028d3df35b0 (approve job). Filled 4 @ 436.1775 at 9:33am. Cash check: $3,126.96 - $1,744.71 = $1,382.25, matches Alpaca. Nothing to cancel.
+- Bought today: V 4 @ 436.1775. Moved its exits to the price paid with ATR 8.19 (from the morning entry): stop 436.1775 - 2 x 8.19 = 419.80, target 436.1775 + 4 x 8.19 = 468.94. Alpaca accepted both replaces, same bracket group 7e6a8489-eee1-49c2-9cf5-8fd5457b672f, gtc:
+  - Stop 423.35 -> 419.80: new id 89869416-2e7c-4354-a956-9b008eab2e3a (held).
+  - Target 472.46 -> 468.94: new id de39b647-120b-47ac-8808-e005c38f2907 (new).
+- Sold today: nothing. The other 4 positions still have both exits with Alpaca, gtc, same bracket groups (stops held, targets new, checked in the full per-symbol sell order list).
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| COST | 1 | 1095.00 | 1072.99 | -$22.01 | 1056.92 | 1171.16 |
+| DIS | 16 | 122.24 | 132.09 | +$157.60 | 116.40 | 133.92 |
+| MA | 2 | 674.745 | 667.79 | -$13.91 | 647.13 | 729.99 |
+| PG | 11 | 171.68 | 175.195 | +$38.67 | 165.14 | 184.76 |
+| V | 4 | 436.1775 | 432.92 | -$13.03 | 419.80 | 468.94 |
+
+- Time limit: at today's open PG (bought 11-17) had held 18 trading days, the oldest. None reaches 30, nothing to sell.
+- Positions: 5 of 5 slots, none free.
+- Looked wrong: nothing. Positions, orders and cash match log.md plus the V fill.
+- Sent the summary with notify.py (Telegram message id 74).
+
 ## 2026-12-10 (Thu, 9:17am New York, before the open): approve job
 
 - Mode: alert. The newest morning entry is from today and lists 1 trade waiting for approval (V, Telegram message id 71).
