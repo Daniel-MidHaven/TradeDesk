@@ -1,5 +1,24 @@
 # log.md (newest entries at the top)
 
+## 2026-12-11 (Fri, 3:37pm New York, market open, closes 4:00pm): close job
+
+- Clock: trading day, closes 4:00pm. Next open Mon 2026-12-14 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,499.71 (down 0.29% today from $9,526.87, prices at 3:37pm), cash $2,437.24. Daily limit (3%) not hit.
+- Bought today: nothing (no buy fills in account activities).
+- Sold today: COST 1 @ 1055.00 by Alpaca's bracket stop at 9:33am (order 5b0775ca-48f2-473b-8fe8-2661acd969eb), -$40.00, -3.65%. Already logged by the post-open job. No other sell fills.
+- Stops and targets: all 4 positions still have both with Alpaca, gtc, same bracket groups (stops held, targets new, checked in the full per-symbol sell order list). Nothing changed.
+
+| Stock | Shares | Paid | Last | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| DIS | 16 | 122.24 | 132.16 | +$158.72 | 116.40 | 133.92 |
+| MA | 2 | 674.745 | 660.0525 | -$29.39 | 647.13 | 729.99 |
+| PG | 11 | 171.68 | 173.68 | +$22.00 | 165.14 | 184.76 |
+| V | 4 | 436.1775 | 429.33 | -$27.39 | 419.80 | 468.94 |
+
+- Time limit: at the next open (Mon 12-14) PG (bought 11-17) has held 20 trading days, DIS (11-19) 18, MA (12-08) 4, V (12-10) 2. None reaches 30, none to sell.
+- Positions: 4 of 5 slots, 1 free.
+- Looked wrong: nothing. Positions, orders and cash match log.md ($2,437.24, unchanged since the COST fill).
+- Sent the summary with notify.py (Telegram message id 78).
+
 ## 2026-12-11 (Fri, 10:08am New York, market open): post-open job
 
 - Clock: trading day (calendar: open 9:30, close 16:00), market open. Next open Mon 2026-12-14 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,528.13 (+0.01% today from $9,526.87), cash $2,437.24. Daily limit (3%) not hit.
