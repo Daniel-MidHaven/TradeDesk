@@ -1,5 +1,39 @@
 # log.md (newest entries at the top)
 
+## Lessons (weekly review, 2026-12-11, week of 2026-12-07 to 12-11; the next runs read this)
+
+- Week result: account $9,826.30 (Fri 12-04 close, portfolio history) to $9,501.92 (Alpaca, after Friday's close): -$324.38, -3.30%. Worst week so far. Daily: -1.69%, +0.09%, -0.36%, -1.11%, -0.26%; no day near the 3% limit. Since the start: $10,000.00 to $9,501.92, -4.98%. Realized this week -$348.22 (3 closed trades). Unrealized +$126.16 on 4 open positions (DIS +152.00, MA -13.91, PG +15.18, V -27.11).
+- Closed trades this week (from Alpaca fills): 3, all stops, 0 wins.
+  - TSLA 4: paid 415.58 (12/01), sold 361.1125 avg (12/07, stop 376.60, gapped down at the open): -$217.87, -13.11%.
+  - WMT 15: paid 130.69 (11/24), sold 124.6667 avg (12/09, stop 124.71, intraday): -$90.35, -4.61%.
+  - COST 1: paid 1095.00 (11/25), sold 1055.00 (12/11, stop 1056.92, intraday): -$40.00, -3.65%.
+- Bought this week: MA 2 @ 674.745 (12/08), V 4 @ 436.1775 (12/10).
+- Backtest expects (breakout, closed trades): 5-year trades.csv 378 trades, 44.7% wins, avg win +7.99%, avg loss -4.73%. One-year replay 83 trades, 38.6% wins, avg win +8.56%, avg loss -4.79%.
+  - This week: 0 of 3 wins, avg loss -7.12% (-4.13% without TSLA).
+  - Since the start: 0 of 7 wins (KO, PEP, COST, ABBV, TSLA, WMT, COST), avg loss -5.35% (-4.06% without TSLA), realized -$623.92. Avg win still n/a.
+  - Seven losses in a row happens about 1.6% (at 44.7% wins) to 3.3% (at 38.6%) of the time. That is now unusual, not just unlucky. Still only 7 trades, and the losses other than TSLA sit at or below the backtest's average loss, so the stop side behaves as expected. What hasn't shown up is the win side: no target has been hit in 4 weeks. DIS has been within about 0.6-1.9 of its 133.92 target since 12-07 without touching it (closed near 131.74 today).
+- Fills vs plan (morning plan = last close; backtest buys at the next open; open is the IEX daily bar, approximate):
+  - MA: planned 674.55, paid 674.745 (+0.03%); IEX open 672.21, so +0.38% above the open.
+  - V: planned 439.72, paid 436.1775 (-0.81%); IEX open 436.395, so -0.05% vs the open.
+  - Across 11 buys the fill averages about +0.22% above the open (was +0.23% over 9). Steady, a small cost vs the backtest.
+  - Stop fills: TSLA 15.49 per share below its stop (gap: pre-market already under the stop; the backtest's gap rule sells at the open too, so most of this was expected, but the fill was also about 2.7% under the IEX open 370.97 during a falling first 6 minutes). WMT 0.04 below (no slippage). COST 1.92 below (0.18%), intraday.
+  - The post-open job moved MA's and V's stop and target to the price paid the same morning, as designed.
+- The loss size is driven by TSLA: its 2 x ATR stop was about 9.4% below entry, so at a flat 20% size it put about $156 at risk to the stop vs $40-120 for the others, and the gap added $62 more. TSLA alone was 63% of this week's realized loss. This is the strongest case so far for the risk-sizing idea below.
+- Concentration: staples are down to 1 open position (PG) after WMT and COST stopped out. The book is now DIS (media), PG (staples), MA and V (both card payments). MA and V move together: both fell on 12-10 and 12-11. Two positions in one narrow group, the same pattern as staples in November.
+- Time limit: PG (bought 11-17) reaches 30 trading days around 12-30; DIS (11-19) around 1-02. Both will likely exit by the time limit if neither the stop nor the target is hit.
+- Process: every job ran on schedule all week. All brackets were with Alpaca at every check (stops held, targets gtc). Fills, cash and positions matched log.md every day, fees reconciled to the cent. The approval flow worked twice (MA 12/08, V 12/10). Nothing looked wrong.
+
+## Proposed changes (weekly review 2026-12-11; the user decides; any change is backtested first; rules.md not edited)
+
+- Size by risk instead of a flat 20% (moved up from "worth a look" on 12-04 to a proposal):
+  - Change: shares = (1% of the account) / (2 x ATR), whole shares, capped at 20% of the account per trade.
+  - Reason: this week TSLA's wide stop turned one trade into -$218, more than WMT and COST together and about 2.2% of the account. With 1% risk (about $98 then) TSLA would have been 2 shares, not 4, and the loss about -$109. Staples and payments with narrow ATRs would stay near 20% because of the cap.
+  - Backtest first over trades.csv's 5 years: return, max drawdown, win rate and the worst single trade, flat 20% vs 1% risk.
+- Still open from 11-20 / 11-27: the sector cap (at most 2 open positions per sector) and adding about +0.2% to entry prices in the backtest. With MA and V both held, "sector" should mean something narrow (payments, staples), not just "financials". These three ideas can go into one backtest run.
+- No change proposed to the entry, stop or target. Seven straight losses is unusual (about 2-3% odds), so it is worth one check in that same run: how often did the backtest see a 7-loss streak, and what was the deepest drawdown? If the live streak is outside what the 5-year test ever showed, that would be a reason to look harder at the entry rule.
+
+- Weekly review summary sent with notify.py (Telegram message id 79). Nothing placed, changed or cancelled.
+
 ## 2026-12-11 (Fri, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: trading day, closes 4:00pm. Next open Mon 2026-12-14 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,499.71 (down 0.29% today from $9,526.87, prices at 3:37pm), cash $2,437.24. Daily limit (3%) not hit.
