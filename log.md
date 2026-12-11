@@ -1,5 +1,25 @@
 # log.md (newest entries at the top)
 
+## 2026-12-11 (Fri, 10:08am New York, market open): post-open job
+
+- Clock: trading day (calendar: open 9:30, close 16:00), market open. Next open Mon 2026-12-14 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,528.13 (+0.01% today from $9,526.87), cash $2,437.24. Daily limit (3%) not hit.
+- Orders placed today by the desk: none (nothing was waiting for approval). Nothing to check or cancel.
+- Bought today: nothing, so no exits to move.
+- Sold today: COST 1 by Alpaca's bracket stop (1056.92) at 9:33am: order 5b0775ca-48f2-473b-8fe8-2661acd969eb, filled 1 @ 1055.00. Paid 1095.00 (11/25): -$40.00, -3.65%. Slippage 1.92 below the stop. Target 1171.16 (fe3dc83b-2953-4e8e-a291-c19aa33e6c3e) cancelled by Alpaca at 9:32am, checked: status canceled. Cash check: $1,382.24 + $1,055.00 = $2,437.24, matches Alpaca.
+- The other 4 positions still have both exits with Alpaca, gtc, same bracket groups (stops held, targets new, checked in the full per-symbol sell order list):
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| DIS | 16 | 122.24 | 132.6245 | +$166.15 | 116.40 | 133.92 |
+| MA | 2 | 674.745 | 663.17 | -$23.15 | 647.13 | 729.99 |
+| PG | 11 | 171.68 | 174.22 | +$27.94 | 165.14 | 184.76 |
+| V | 4 | 436.1775 | 431.535 | -$18.57 | 419.80 | 468.94 |
+
+- Time limit: at today's open PG (bought 11-17) had held 19 trading days, the oldest. None reaches 30, nothing to sell.
+- Positions: 4 of 5 slots, 1 free.
+- Looked wrong: nothing. Positions, orders and cash match log.md plus the COST stop fill.
+- Sent the summary with notify.py (Telegram message id 77).
+
 ## 2026-12-11 (Fri, 9:17am New York, before the open): approve job
 
 - Mode: alert. The newest morning entry (today, 8:37am) lists nothing waiting for approval, so nothing to check or place. Stopped.
