@@ -1,5 +1,24 @@
 # log.md (newest entries at the top)
 
+## 2026-12-14 (Mon, 10:08am New York, market open): post-open job
+
+- Clock: trading day, market open, closes 4:00pm. Next open Tue 2026-12-15 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,512.59 (+0.26% today from $9,488.32), cash $2,437.20. Daily limit (3%) not hit.
+- Orders placed today by the desk: none (nothing was waiting for approval). Nothing to check or cancel.
+- Bought today: nothing, so no exits to move. Sold today: nothing (no filled sell orders today).
+- All 4 positions still have both exits with Alpaca, gtc, same bracket groups (stops held, targets new, checked in the full order list):
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| DIS | 16 | 122.24 | 132.815 | +$169.20 | 116.40 | 133.92 |
+| MA | 2 | 674.745 | 660.44 | -$28.61 | 647.13 | 729.99 |
+| PG | 11 | 171.68 | 173.235 | +$17.11 | 165.14 | 184.76 |
+| V | 4 | 436.1775 | 430.97 | -$20.83 | 419.80 | 468.94 |
+
+- Time limit: at today's open PG (bought 11-17) had held 20 trading days, the oldest. None reaches 30, nothing to sell.
+- Positions: 4 of 5 slots, 1 free.
+- Looked wrong: nothing. Positions, orders and cash ($2,437.20) match log.md.
+- Sent the summary with notify.py (Telegram message id 81).
+
 ## 2026-12-14 (Mon, 9:17am New York, before the open): approve job
 
 - Mode: alert. The newest morning entry (today, 8:37am) lists nothing waiting for approval, so nothing to check or place. Stopped.
