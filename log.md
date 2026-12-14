@@ -1,5 +1,20 @@
 # log.md (newest entries at the top)
 
+## 2026-12-14 (Mon, 8:37am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. Nothing waiting for approval.
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. The run started at 8:37am, before the 9:25am cutoff.
+- Account PA35HKRDP (paper), ACTIVE, value $9,519.00 (pre-market prices), cash $2,437.20. Cash is $0.04 below the close job's $2,437.24: the CAT ($0.01) and REG ($0.03) fees for Friday's COST stop fill, checked in account activities. Daily limit: last full trading day (Fri 2026-12-11) -0.40% ($9,526.87 to $9,488.32, portfolio history). Not hit.
+- Positions: DIS 16, MA 2, PG 11, V 4 (4 of 5 slots, 1 free). Matches log.md. Open orders: the 4 bracket targets (DIS 133.92, MA 729.99, PG 184.76, V 468.94), gtc, status new; the 4 stops (DIS 116.40, MA 647.13, PG 165.14, V 419.80), gtc, status held, same bracket groups (checked in the full per-symbol sell order list).
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-11, no warnings; rerun by the main session, same result): 0 of 30 qualify.
+- Time limit: at today's open PG (bought 11-17) has held 20 trading days, DIS (11-19) 18, MA (12-08) 4, V (12-10) 2. None reaches 30, nothing to sell.
+- Looked wrong: nothing.
+- Sent the summary with notify.py (Telegram message id 80).
+
+### For the next run
+- Nothing waiting for approval; jobs/approve.md has nothing to place today.
+- Notes: DIS 132.59 pre-market, 1.33 below its target 133.92. V 431.00 pre-market, 11.20 above its stop 419.80.
+
 ## Lessons (weekly review, 2026-12-11, week of 2026-12-07 to 12-11; the next runs read this)
 
 - Week result: account $9,826.30 (Fri 12-04 close, portfolio history) to $9,501.92 (Alpaca, after Friday's close): -$324.38, -3.30%. Worst week so far. Daily: -1.69%, +0.09%, -0.36%, -1.11%, -0.26%; no day near the 3% limit. Since the start: $10,000.00 to $9,501.92, -4.98%. Realized this week -$348.22 (3 closed trades). Unrealized +$126.16 on 4 open positions (DIS +152.00, MA -13.91, PG +15.18, V -27.11).
