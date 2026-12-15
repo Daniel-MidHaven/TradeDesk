@@ -1,5 +1,31 @@
 # log.md (newest entries at the top)
 
+## 2026-12-15 (Tue, 8:37am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. 1 trade waiting for approval (MCD).
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. The run started at 8:37am, before the 9:25am cutoff.
+- Account PA35HKRDP (paper), ACTIVE, value $9,524.18 (pre-market prices), cash $2,437.20 (matches the close job). Daily limit: last full trading day (Mon 2026-12-14) -0.08% ($9,488.32 to $9,480.54, portfolio history). Not hit.
+- Positions: DIS 16, MA 2, PG 11, V 4 (4 of 5 slots, 1 free). Matches log.md. Open orders: the 4 bracket targets (DIS 133.92, MA 729.99, PG 184.76, V 468.94), gtc, status new; the 4 stops (DIS 116.40, MA 647.13, PG 165.14, V 419.80), gtc, status held, same bracket groups (checked in the full per-symbol sell order list).
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-14, no warnings; rerun by the main session, same table): 1 of 30 qualifies: MCD (close 287.52 > 55-day high 284.64, above 200-day avg 272.91, +1.9% 6-mo). Not held, in stocks.txt, takes the 1 free slot.
+- Size: 20% of $9,524.18 = $1,904.84, whole shares: MCD 6 shares (about $1,725.12). Cash $2,437.20 covers it.
+- News (Alpaca feed): MCD no earnings found in the next 2 days (earnings calendar not checked). Wells Fargo raised its target to $320 from $300 (12-14). Other items minor.
+- Time limit: at today's open PG (bought 11-17) has held 21 trading days, DIS (11-19) 19, MA (12-08) 5, V (12-10) 3. None reaches 30, nothing to sell.
+- Looked wrong: nothing.
+
+### Waiting for approval
+Telegram message id: 83
+Only counts before the open on Tue 2026-12-15 (9:30am New York). If not approved by then, drop it.
+Stop (2 x ATR) and target (4 x ATR) are estimates from the last close; the post-open job moves them to the price actually paid.
+
+| Stock | Shares | Last close | About | ATR(14) | Stop (est.) | Target (est.) | 6-mo gain | News |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MCD | 6 | 287.52 | $1,725 | 5.22 | 277.07 | 308.41 | +1.9% | No earnings found in the next 2 days. Wells Fargo target raised to $320 (12-14). |
+
+### For the next run
+- jobs/approve.md: check for "Take it." after Telegram message id 83. Recheck the account, positions and open orders before placing. Only before 9:30am. Bracket order: buy 6 MCD at the market, gtc, stop 277.07, target 308.41.
+- If placed, the post-open job must check the fill and move the stop and target to the price paid, using ATR 5.22.
+- Notes: DIS 133.78 pre-market, 0.14 below its target 133.92.
+
 ## 2026-12-14 (Mon, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: trading day, closes 4:00pm. Next open Tue 2026-12-15 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,485.76 (down 0.03% today from $9,488.32, prices at 3:37pm), cash $2,437.20. Daily limit (3%) not hit.
