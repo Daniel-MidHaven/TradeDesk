@@ -1,5 +1,24 @@
 # log.md (newest entries at the top)
 
+## 2026-12-15 (Tue, 10:08am New York, market open): post-open job
+
+- Clock: trading day, market open, closes 4:00pm. Next open Wed 2026-12-16 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,469.48 (-0.12% today from $9,480.54), cash $4,581.16. Daily limit (3%) not hit.
+- Orders placed today by the desk: none (MCD 6 was not approved and was dropped). Nothing to check or cancel.
+- Bought today: nothing, so no exits to move.
+- Sold today: **DIS 16 hit its target.** The take-profit (limit 133.92, gtc) filled at 9:40am, 16 shares at an average of $133.9975 (2 at 133.98, 14 at 134.00). Paid 122.24, realized +$188.12 (+9.6%). Alpaca cancelled the DIS stop (116.40) in the same bracket group. Checked: no DIS position, no open DIS orders. Cash $2,437.20 + $2,143.96 = $4,581.16, matches the account.
+- The other 3 positions still have both exits with Alpaca, gtc, same bracket groups (stops held, targets new, checked in the full per-symbol sell order list):
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| MA | 2 | 674.745 | 649.04 | -$51.41 | 647.13 | 729.99 |
+| PG | 11 | 171.68 | 172.36 | +$7.48 | 165.14 | 184.76 |
+| V | 4 | 436.1775 | 423.57 | -$50.43 | 419.80 | 468.94 |
+
+- Time limit: at today's open PG (bought 11-17) had held 21 trading days, MA (12-08) 5, V (12-10) 3. None reaches 30, nothing to sell.
+- Positions: 3 of 5 slots, 2 free.
+- Looked wrong: nothing. Positions, orders and cash match. Notes: MA 649.04 is 1.91 above its stop 647.13; V 423.57 is 3.77 above its stop 419.80.
+- Sent the summary with notify.py (Telegram message id 85).
+
 ## 2026-12-15 (Tue, 9:17am New York, before the open): approve job
 
 - Mode: alert. The newest morning entry (today, 8:37am) lists 1 trade waiting for approval: MCD 6 (Telegram message id 83).
