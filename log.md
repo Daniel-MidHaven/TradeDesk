@@ -1,5 +1,13 @@
 # log.md (newest entries at the top)
 
+## 2026-12-15 (Tue, 9:17am New York, before the open): approve job
+
+- Mode: alert. The newest morning entry (today, 8:37am) lists 1 trade waiting for approval: MCD 6 (Telegram message id 83).
+- Clock: today is a trading day, market closed, opens 9:30am New York. Checked at 9:17am.
+- `python3 check_approval.py --after-message-id 83` printed NOT APPROVED.
+- Placed nothing. MCD 6 is dropped (marked below).
+- Sent one line saying so with notify.py (Telegram message id 84).
+
 ## 2026-12-15 (Tue, 8:37am New York, before the open): morning job
 
 - Mode: alert. Nothing placed. 1 trade waiting for approval (MCD).
@@ -12,7 +20,7 @@
 - Time limit: at today's open PG (bought 11-17) has held 21 trading days, DIS (11-19) 19, MA (12-08) 5, V (12-10) 3. None reaches 30, nothing to sell.
 - Looked wrong: nothing.
 
-### Waiting for approval
+### Waiting for approval (DROPPED, not approved, see the approve job above)
 Telegram message id: 83
 Only counts before the open on Tue 2026-12-15 (9:30am New York). If not approved by then, drop it.
 Stop (2 x ATR) and target (4 x ATR) are estimates from the last close; the post-open job moves them to the price actually paid.
