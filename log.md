@@ -1,5 +1,26 @@
 # log.md (newest entries at the top)
 
+## 2026-12-15 (Tue, 3:37pm New York, market open, closes 4:00pm): close job
+
+- Clock: trading day, closes 4:00pm. Next open Wed 2026-12-16 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,446.46 (down 0.36% today from $9,480.54, prices at 3:37pm), cash $7,554.18. Daily limit (3%) not hit.
+- Bought today: nothing (MCD 6 was not approved; no buy fills in account activities today).
+- Sold today: 3 exits, all by Alpaca's bracket orders.
+  - DIS 16 hit its target at 9:40am: avg $133.9975, paid 122.24, +$188.12 (+9.6%). Already logged by the post-open job.
+  - **MA 2 hit its stop** (647.13) at 10:57am: sold 2 at $647.05, paid 674.745, realized -$55.39 (-4.1%). Alpaca cancelled the MA target (729.99) in the same bracket group.
+  - **V 4 hit its stop** (419.80) at 12:32pm: sold 4 at $419.73, paid 436.1775, realized -$65.79 (-3.8%). Alpaca cancelled the V target (468.94) in the same bracket group.
+  - Realized today: +$188.12 - $55.39 - $65.79 = +$66.94.
+- Cash check: $4,581.16 (post-open job) + MA $1,294.10 + V $1,678.92 = $7,554.18, matches the account. Cash + PG market value $1,892.28 = $9,446.46, matches the account value.
+- Stops and targets: PG, the only position left, still has both with Alpaca, gtc, same bracket group (stop 165.14 held, target 184.76 new, checked in the full per-symbol sell order list). No MA or V position and no open MA or V orders left. Nothing changed.
+
+| Stock | Shares | Paid | Last | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| PG | 11 | 171.68 | 172.025 | +$3.80 | 165.14 | 184.76 |
+
+- Time limit: at the next open (Wed 12-16) PG (bought 11-17) has held 22 trading days. Under 30, nothing to sell.
+- Positions: 1 of 5 slots, 4 free.
+- Looked wrong: nothing. Positions, orders and cash match the fills.
+- Sent the summary with notify.py (Telegram message id 86).
+
 ## 2026-12-15 (Tue, 10:08am New York, market open): post-open job
 
 - Clock: trading day, market open, closes 4:00pm. Next open Wed 2026-12-16 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,469.48 (-0.12% today from $9,480.54), cash $4,581.16. Daily limit (3%) not hit.
