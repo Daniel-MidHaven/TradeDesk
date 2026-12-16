@@ -1,5 +1,20 @@
 # log.md (newest entries at the top)
 
+## 2026-12-16 (Wed, 8:37am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. Nothing waiting for approval.
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. The run started at 8:37am, before the 9:25am cutoff.
+- Account PA35HKRDP (paper), ACTIVE, value $9,438.47 (pre-market prices), cash $7,554.06. Cash is $0.12 below the close job's $7,554.18: the CAT ($0.01) and REG ($0.11) fees for yesterday's DIS, MA and V sells, checked in account activities. Daily limit: last full trading day (Tue 2026-12-15) -0.38% ($9,480.54 to $9,444.30, portfolio history). Not hit.
+- Positions: PG 11 (1 of 5 slots, 4 free). Matches log.md. Open orders: PG target 184.76 (gtc, new) and PG stop 165.14 (gtc, held), same bracket group (checked in the full per-symbol sell order list). No other open orders.
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-15, no warnings; rerun by the main session, same result): 0 of 30 qualify.
+- Time limit: at today's open PG (bought 11-17) has held 22 trading days. Under 30, nothing to sell.
+- Looked wrong: nothing.
+- Sent the summary with notify.py (Telegram message id 87).
+
+### For the next run
+- Nothing waiting for approval; jobs/approve.md has nothing to place today.
+- Notes: PG 171.31 pre-market, 6.17 above its stop 165.14.
+
 ## 2026-12-15 (Tue, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: trading day, closes 4:00pm. Next open Wed 2026-12-16 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,446.46 (down 0.36% today from $9,480.54, prices at 3:37pm), cash $7,554.18. Daily limit (3%) not hit.
