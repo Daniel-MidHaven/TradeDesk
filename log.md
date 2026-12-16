@@ -1,5 +1,22 @@
 # log.md (newest entries at the top)
 
+## 2026-12-16 (Wed, 3:37pm New York, market open, closes 4:00pm): close job
+
+- Clock: trading day, closes 4:00pm. Next open Thu 2026-12-17 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,458.38 (up 0.15% today from $9,444.30, prices at 3:37pm), cash $7,554.06. Daily limit (3%) not hit.
+- Bought today: nothing (nothing was waiting for approval; no buy fills in account activities today).
+- Sold today: nothing (no sell fills in account activities today; only yesterday's CAT $0.01 and REG $0.11 fees, already noted by the morning job).
+- Cash check: cash $7,554.06 + PG market value $1,904.32 = $9,458.38, matches the account value. Cash unchanged since the morning job.
+- Stops and targets: PG, the only position, still has both with Alpaca, gtc, same bracket group (stop 165.14 held, target 184.76 new, checked in the full per-symbol sell order list). No other open orders. Nothing changed.
+
+| Stock | Shares | Paid | Last | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| PG | 11 | 171.68 | 173.12 | +$15.84 | 165.14 | 184.76 |
+
+- Time limit: at the next open (Thu 12-17) PG (bought 11-17) has held 23 trading days. Under 30, nothing to sell.
+- Positions: 1 of 5 slots, 4 free.
+- Looked wrong: nothing. Positions, orders and cash match log.md.
+- Sent the summary with notify.py (Telegram message id 89).
+
 ## 2026-12-16 (Wed, 10:08am New York, market open): post-open job
 
 - Clock: trading day, market open, closes 4:00pm. Next open Thu 2026-12-17 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,440.18 (-0.04% today from $9,444.30), cash $7,554.06 (matches the morning job). Daily limit (3%) not hit.
