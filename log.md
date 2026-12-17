@@ -1,5 +1,20 @@
 # log.md (newest entries at the top)
 
+## 2026-12-17 (Thu, 3:37pm New York, market open, closes 4:00pm): close job
+
+- Clock: trading day, closes 4:00pm. Next open Fri 2026-12-18 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,472.65 (down 0.13% today from $9,484.64, prices at 3:37pm), cash $7,584.06 (unchanged since the morning job). Daily limit (3%) not hit.
+- Bought today: nothing. Sold today: nothing. No orders submitted since yesterday's close job.
+- PG, the only position, still has both exits with Alpaca, gtc, same bracket group (stop 165.14 held, target 184.76 new, checked in the full per-symbol order list). Nothing changed.
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| PG | 11 | 171.68 | 171.69 | +$0.11 | 165.14 | 184.76 |
+
+- Time limit: at tomorrow's open (Fri 2026-12-18) PG (bought 11-17) will have held 24 trading days. Under 30, nothing for the post-open job to sell.
+- Positions: 1 of 5 slots, 4 free.
+- Looked wrong: nothing. Positions, orders and cash match log.md.
+- Sent the summary with notify.py (Telegram message id 92).
+
 ## 2026-12-17 (Thu, 10:08am New York, market open): post-open job
 
 - Clock: trading day, market open, closes 4:00pm. Next open Fri 2026-12-18 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,466.33 (-0.19% today from $9,484.64), cash $7,584.06 (matches the morning job). Daily limit (3%) not hit.
