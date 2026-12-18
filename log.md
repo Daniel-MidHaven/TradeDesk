@@ -1,5 +1,44 @@
 # log.md (newest entries at the top)
 
+## Lessons (weekly review, 2026-12-18, week of 2026-12-14 to 12-18; the next runs read this)
+
+- Week result: account $9,488.32 (Fri 12-11 close, portfolio history) to $9,584.63 (Alpaca, after Friday's close): +$96.31, +1.02%. First up week since 11-27. Daily: -0.08%, -0.38%, +0.43% (includes the $30 COST special dividend), -0.10%, +1.16%; no day near the 3% limit. Since the start: $10,000.00 to $9,584.63, -4.15%. (Last week's entry used $9,501.92 for Friday; portfolio history settled at $9,488.32, so this week starts from that.)
+- Closed trades this week (from Alpaca fills): 3. 1 target, 2 stops. Realized +$66.94. Plus the $30.00 COST dividend and $0.12 fees.
+  - **DIS 16: the first win.** Paid 122.24 (11-19), sold 133.9975 avg (12-15, target 133.92, 9:40am): +$188.12, +9.62%.
+  - MA 2: paid 674.745 (12-08), sold 647.05 (12-15, stop 647.13, 10:57am): -$55.39, -4.11%.
+  - V 4: paid 436.1775 (12-10), sold 419.73 (12-15, stop 419.80, 12:32pm): -$65.79, -3.77%.
+- Bought this week: CSCO 15 @ 126.662 and AVGO 4 @ 383.4975 (12-18). Open now: AVGO +$24.16, CSCO +$61.86, PG +$26.07 = +$112.09 unrealized. All three have both exits with Alpaca (stops held, targets gtc).
+- Backtest expects (breakout, closed trades, "still open" rows left out): 5-year trades.csv 378 trades, 44.7% wins, avg win +7.99%, avg loss -4.73%. One-year replay 83 trades, 38.6% wins, avg win +8.56%, avg loss -4.79%.
+  - This week: 1 of 3 wins (33%), avg win +9.62%, avg loss -3.94%. Close to the backtest's shape.
+  - Since the start: 1 of 10 wins (10%). Avg win +9.62% (one trade), avg loss -5.04% (-4.03% without TSLA). Realized -$556.98, plus the $30 dividend.
+  - 1 or fewer wins in 10 trades: about 2.2% (at 44.7%) to 3.5% (at 38.6%) by chance. Last week asked whether the backtest itself ever saw a streak like this. It did: the longest losing streak is 10 in both trades.csv and the replay, and 25 of 369 rolling 10-trade windows in trades.csv (6.8%) had 1 win or fewer (5 of 74 in the replay). So the live run is bad but inside what the 5-year test already lived through. No reason yet to touch the entry rule.
+  - The DIS win came out at the size the rule expects (4 x ATR target, about +9.6%). The win side works when the target is reached; the question is only how often.
+- Fills vs plan (morning plan = last close; backtest buys at the next open; open is the IEX daily bar, approximate):
+  - CSCO: planned 125.22, paid 126.662 (+1.15%); IEX open 125.825, so +0.67% above the open. Filled in two lots: 7 @ 126.31 at 9:30:27, 8 @ 126.97 at 9:32:50, while the price ran up.
+  - AVGO: planned 389.05, paid 383.4975 (-1.43%); IEX open 385.04, so -0.40% below the open. Filled in three lots between 9:30:59 and 9:33:07.
+  - Across 13 buys the fill averages about +0.21% above the open (was +0.22% over 11). Steady, a small cost vs the backtest.
+  - Exits: MA 0.08 below its stop, V 0.07 below its stop (both about 0.01-0.02%), DIS 0.08 above its target limit. No exit slippage worth noting this week.
+  - The post-open job moved CSCO's and AVGO's stop and target to the price paid the same morning, as designed.
+- Concentration: MA and V (both card payments) stopped out 1.5 hours apart on 12-15, together -$121.18. Same pattern as KO and PEP in November: two positions in one narrow group act like one bigger bet. The book now is CSCO (networking), AVGO (chips) and PG (staples). CSCO and AVGO are both tech hardware; watch whether they move together.
+- **Time limit: the count was inconsistent and needs one method.** Use the backtest's method (backtest.py line 97: sell at the open when the open's day is 30 or more trading days after the buy day). Count with Alpaca's calendar, the buy day is day 0, and an open counts the day it happens on.
+  - PG (bought 11-17): Mon 12-21 open = day 23. **Day 30 = the open on Thu 2026-12-31.** Sell PG at that open if neither exit has hit.
+  - CSCO and AVGO (bought 12-18): day 30 = the open on Wed 2027-02-03.
+  - The morning and post-open jobs had been running about 2 days ahead (12-18 morning said 24 and post-open said 25; the correct count at the 12-18 open was 22). At that drift PG would have been sold early on 12-29. The close job's 23 for Monday's open is correct.
+- Process: every job ran on schedule all week. All brackets were with Alpaca at every check. Fills, cash and positions matched log.md every day, the COST dividend and fees reconciled to the cent. The approval flow worked once (CSCO and AVGO, 12-18) and correctly dropped MCD (12-15, not approved). Nothing looked wrong.
+
+## Proposed changes (weekly review 2026-12-18; the user decides; any change is backtested first; rules.md not edited)
+
+- Write the time limit counting into rules.md so every job counts the same way:
+  - Change: "Time limit: sell at the open on the 30th trading day after the buy day (buy day = day 0, Alpaca calendar)."
+  - Reason: this matches what backtest.py already does, so no new backtest is needed; it only removes the 2-day drift found this week.
+- Still open, unchanged (one backtest run over trades.csv's 5 years can cover all three):
+  - Size by risk: shares = 1% of the account / (2 x ATR), whole shares, capped at 20% per trade.
+  - Sector cap: at most 2 open positions per narrow group (staples, payments, chips). This week's MA and V stops are a second example.
+  - Add about +0.2% to entry prices in the backtest (fills average +0.21% over the open across 13 buys).
+- No change proposed to the entry, stop or target. The backtest has seen 10-loss streaks and 1-in-10 stretches before (see Lessons), and the one win came out at the expected size.
+
+- Weekly review summary sent with notify.py (Telegram message id 98). Nothing placed, changed or cancelled.
+
 ## 2026-12-18 (Fri, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: trading day, closes 4:00pm. Next open Mon 2026-12-21 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,591.73 (up 1.23% today from $9,474.96, prices at 3:37pm), cash $4,150.14 (unchanged since the post-open job). Daily limit (3%) not hit.
