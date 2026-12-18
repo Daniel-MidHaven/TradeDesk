@@ -1,5 +1,25 @@
 # log.md (newest entries at the top)
 
+## 2026-12-18 (Fri, 10:08am New York, market open): post-open job
+
+- Clock: trading day, market open, closes 4:00pm. Next open Mon 2026-12-21 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,525.36 (up 0.53% today from $9,474.96), cash $4,150.14. Daily limit (3%) not hit.
+- Orders placed today (approve job): CSCO bracket fe3a9e0d-454d-4b56-91e2-fd5386d0f63d filled 15 @ 126.662 at 9:32am; AVGO bracket 3f082d79-f5c2-4599-9602-4fd5fe5fee6e filled 4 @ 383.4975 at 9:33am. Cash check: $7,584.06 - $1,899.93 - $1,533.99 = $4,150.14, matches Alpaca. Nothing to cancel.
+- Bought today: moved each one's exits to the price paid with the ATR from the morning entry. Alpaca accepted all four replaces, gtc, same bracket groups:
+  - CSCO (ATR 4.84, group aba45cc7-df8c-4d25-96f2-6ba2b7ebd044): stop 126.662 - 9.68 = 116.98 (was 115.55), new id 5cf876a5-7d96-4c99-8bf8-7be4b3939d11 (held); target 126.662 + 19.36 = 146.02 (was 144.57), new id acad2c57-02b0-4c4c-9f87-a4a7b4485872 (new).
+  - AVGO (ATR 19.36, group 5148fa67-782c-4f4e-85d4-266a9ea730d3): stop 383.4975 - 38.72 = 344.78 (was 350.34), new id 87f09151-827c-4f56-98e2-f352a522e80f (held); target 383.4975 + 77.44 = 460.94 (was 466.47), new id 8efaeefa-f842-4087-8276-2b73cb1a57f7 (new).
+- Sold today: nothing. PG still has both exits with Alpaca, gtc, same bracket group (stop 165.14 held, target 184.76 new, checked in the full per-symbol order list).
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| AVGO | 4 | 383.4975 | 384.245 | +$2.99 | 344.78 | 460.94 |
+| CSCO | 15 | 126.662 | 128.73 | +$31.02 | 116.98 | 146.02 |
+| PG | 11 | 171.68 | 173.39 | +$18.81 | 165.14 | 184.76 |
+
+- Time limit: at today's open PG (bought 11-17) had held 25 trading days. Under 30, nothing to sell.
+- Positions: 3 of 5 slots, 2 free.
+- Looked wrong: nothing. Positions, orders and cash match log.md plus today's two fills.
+- Sent the summary with notify.py (Telegram message id 96).
+
 ## 2026-12-18 (Fri, 9:21am New York, before the open): approve job
 
 - Mode: alert. The newest morning entry is from today and lists 2 trades waiting for approval (Telegram message id 93).
