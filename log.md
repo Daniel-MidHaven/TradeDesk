@@ -1,5 +1,22 @@
 # log.md (newest entries at the top)
 
+## 2026-12-18 (Fri, 3:37pm New York, market open, closes 4:00pm): close job
+
+- Clock: trading day, closes 4:00pm. Next open Mon 2026-12-21 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,591.73 (up 1.23% today from $9,474.96, prices at 3:37pm), cash $4,150.14 (unchanged since the post-open job). Daily limit (3%) not hit.
+- Bought today: CSCO 15 @ 126.662 and AVGO 4 @ 383.4975 (approve job brackets, filled at the open). Sold today: nothing. No orders submitted since the post-open job's replaces.
+- Every position still has both exits with Alpaca, gtc, same bracket group (checked in the full order list, and per symbol for PG). Nothing changed.
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| AVGO | 4 | 383.4975 | 390.54 | +$28.17 | 344.78 | 460.94 |
+| CSCO | 15 | 126.662 | 130.75 | +$61.32 | 116.98 | 146.02 |
+| PG | 11 | 171.68 | 174.37 | +$29.62 | 165.14 | 184.76 |
+
+- Time limit: at Monday's open (2026-12-21), counted from Alpaca's calendar, PG (bought 11-17) will have held 23 trading days (11-17 to 12-18) and CSCO and AVGO (bought 12-18) 1 day. All under 30, so the post-open job has nothing to sell. Note: earlier entries said PG held 24 days at the 12-18 open, but the calendar count gives 22. It is under 30 either way; the weekly review should settle on one way to count.
+- Positions: 3 of 5 slots, 2 free.
+- Looked wrong: nothing. Positions, orders and cash match log.md.
+- Sent the summary with notify.py (Telegram message id 97).
+
 ## 2026-12-18 (Fri, 10:08am New York, market open): post-open job
 
 - Clock: trading day, market open, closes 4:00pm. Next open Mon 2026-12-21 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,525.36 (up 0.53% today from $9,474.96), cash $4,150.14. Daily limit (3%) not hit.
