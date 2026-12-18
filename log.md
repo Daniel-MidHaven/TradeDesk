@@ -1,5 +1,22 @@
 # log.md (newest entries at the top)
 
+## 2026-12-18 (Fri, 9:21am New York, before the open): approve job
+
+- Mode: alert. The newest morning entry is from today and lists 2 trades waiting for approval (Telegram message id 93).
+- Clock: today is a trading day, market closed, opens 9:30am New York. Checked at 9:21am.
+- `python3 check_approval.py --after-message-id 93` printed APPROVED.
+- Rechecked: account PA35HKRDP (paper), ACTIVE, value $9,476.83, cash $7,584.06 (unchanged). Positions: PG 11 only, matches log.md. Open orders: PG target 184.76 (gtc, new) and PG stop 165.14 (gtc, held), same bracket group; nothing else open, nothing for CSCO or AVGO. Daily limit: last full trading day (Thu 2026-12-17) -0.10% ($9,484.64 to $9,474.96, portfolio history), not hit. 2 new positions makes 3 of 5. About $3,434 total, within cash.
+- Placed 2 bracket orders, buy at the market, time in force gtc, for the open (shares, stop and target from the morning entry):
+
+| Stock | Shares | Stop | Target | Order id | Status |
+| --- | --- | --- | --- | --- | --- |
+| CSCO | 15 | 115.55 | 144.57 | fe3a9e0d-454d-4b56-91e2-fd5386d0f63d | pending_new |
+| AVGO | 4 | 350.34 | 466.47 | 3f082d79-f5c2-4599-9602-4fd5fe5fee6e | pending_new |
+
+- Sent the summary with notify.py (Telegram message id 95).
+- Looked wrong: nothing.
+- For the post-open job: check the fills and move each stop (2 x ATR) and target (4 x ATR) to the price paid, using the ATR in the morning entry (CSCO 4.84, AVGO 19.36).
+
 ## 2026-12-18 (Fri, 8:37am New York, before the open): morning job
 
 - Mode: alert. Nothing placed. 2 trades waiting for approval, sent to Telegram.
