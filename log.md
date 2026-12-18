@@ -1,5 +1,30 @@
 # log.md (newest entries at the top)
 
+## 2026-12-18 (Fri, 8:37am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. 2 trades waiting for approval, sent to Telegram.
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. The run started at 8:37am, before the 9:25am cutoff.
+- Account PA35HKRDP (paper), ACTIVE, value $9,478.92 (pre-market prices), cash $7,584.06 (unchanged since the close job). Daily limit: last full trading day (Thu 2026-12-17) -0.10% ($9,484.64 to $9,474.96, portfolio history). Not hit.
+- Positions: PG 11 (1 of 5 slots, 4 free). Matches log.md. Open orders: PG target 184.76 (gtc, new) and PG stop 165.14 (gtc, held), same bracket group (checked in the full per-symbol order list). No other open orders, and no orders submitted since the close job.
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-17, no warnings; rerun by the main session, same result): 2 of 30 qualify, CSCO and AVGO. Neither held. 2 trades fit in the 4 free slots, so the six-month ranking did not have to drop any. Cost about $3,434, within cash.
+- Time limit: at today's open PG (bought 11-17) has held 24 trading days. Under 30, nothing to sell.
+- Looked wrong: nothing.
+
+### Waiting for approval
+Telegram message id: 93
+Only counts before the open on Fri 2026-12-18 (9:30am New York). If not approved by then, drop them.
+Size is 20% of $9,478.92 = $1,895.78 per trade, whole shares. Stop (2 x ATR) and target (4 x ATR) are estimates from the last close; the post-open job moves them to the price actually paid.
+
+| Stock | Shares | Last close | About | ATR(14) | Stop (est.) | Target (est.) | 6-mo gain | News |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CSCO | 15 | 125.22 | $1,878 | 4.84 | 115.55 | 144.57 | +5.6% | No earnings in the next 2 days. Greek cybersecurity authority warns of active exploitation of a critical Cisco Secure Firewall ASA/FTD vulnerability (12/18). Dividend raised 2.47% (12/16). AI research consortium, Richard Sutton named Chief AI Advisor (12/15). |
+| AVGO | 4 | 389.05 | $1,556 | 19.36 | 350.34 | 466.47 | -5.1% | No earnings in the next 2 days. Bernstein named it its top chip pick (12/15). SpaceX-Broadcom AI chip report (12/17), denied by Musk. $5M Hyperlight investment (12/16). |
+
+### For the next run
+- jobs/approve.md: check for "Take it." after Telegram message id 93. Recheck the account, positions and open orders before placing. Only before 9:30am.
+- If placed, the post-open job must check the fills and move each stop and target to the price paid, using the ATR above.
+- Notes: PG 172.26 pre-market, 7.12 above its stop 165.14.
+
 ## 2026-12-17 (Thu, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: trading day, closes 4:00pm. Next open Fri 2026-12-18 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,472.65 (down 0.13% today from $9,484.64, prices at 3:37pm), cash $7,584.06 (unchanged since the morning job). Daily limit (3%) not hit.
