@@ -1,5 +1,20 @@
 # log.md (newest entries at the top)
 
+## 2026-12-21 (Mon, 8:37am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. Nothing waiting for approval.
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. The run started at 8:37am, before the 9:25am cutoff.
+- Account PA35HKRDP (paper), ACTIVE, value $9,583.90 (pre-market prices), cash $4,150.13. Daily limit: last full trading day (Fri 2026-12-18) +1.28% ($9,474.96 to $9,595.96, portfolio history). Not hit.
+- Positions: AVGO 4, CSCO 15, PG 11 (3 of 5 slots, 2 free). Matches log.md. Open orders: each position has its stop (held) and target (new), gtc, same bracket group, checked in the full per-symbol order list: AVGO 344.78 / 460.94, CSCO 116.98 / 146.02, PG 165.14 / 184.76. No other open orders, and no orders submitted since the post-open job's replaces on 12-18.
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-18, no warnings; rerun by the main session, same result): 2 of 30 qualify, CSCO (close 130.97) and AVGO (close 390.33). Both are already held, so both are skipped. No new trades.
+- Time limit (Alpaca calendar, buy day = day 0): at today's open PG (bought 11-17) is on day 23, CSCO and AVGO (bought 12-18) on day 1. All under 30, nothing to sell. PG's day 30 is the open on Thu 2026-12-31.
+- Looked wrong: nothing. Note: cash is $4,150.13, $0.01 below the $4,150.14 the 12-18 close job logged (likely a small fee posted with the 12-18 balance); not a reason to hold anything, and nothing was placed anyway.
+- Sent the summary with notify.py (Telegram message id 99).
+
+### For the next run
+- Nothing for jobs/approve.md today: no trades are waiting for approval.
+- Post-open and close jobs: check the three brackets are still with Alpaca. PG time-limit sell is at the open on 2026-12-31 if neither exit hits first.
+
 ## Lessons (weekly review, 2026-12-18, week of 2026-12-14 to 12-18; the next runs read this)
 
 - Week result: account $9,488.32 (Fri 12-11 close, portfolio history) to $9,584.63 (Alpaca, after Friday's close): +$96.31, +1.02%. First up week since 11-27. Daily: -0.08%, -0.38%, +0.43% (includes the $30 COST special dividend), -0.10%, +1.16%; no day near the 3% limit. Since the start: $10,000.00 to $9,584.63, -4.15%. (Last week's entry used $9,501.92 for Friday; portfolio history settled at $9,488.32, so this week starts from that.)
