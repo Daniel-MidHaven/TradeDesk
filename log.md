@@ -1,5 +1,23 @@
 # log.md (newest entries at the top)
 
+## 2026-12-21 (Mon, 10:08am New York, market open): post-open job
+
+- Clock: trading day, market open, closes 4:00pm. Next open Tue 2026-12-22 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,576.03 (down 0.21% today from $9,595.96), cash $4,150.13 (matches the morning job). Daily limit (3%) not hit.
+- Orders placed today: none (nothing was waiting for approval). No orders submitted since the 12-18 post-open job's replaces. Nothing to check for fills, nothing to cancel.
+- Bought today: nothing, so no exits to move.
+- Time limit (Alpaca calendar, buy day = day 0): at today's open PG (bought 11-17) is on day 23, CSCO and AVGO (bought 12-18) on day 1. All under 30, nothing to sell. PG's day 30 is the open on Thu 2026-12-31.
+- Every position still has both exits with Alpaca, gtc, same bracket group (checked in the full per-symbol order list). Nothing changed.
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| AVGO | 4 | 383.4975 | 392.29 | +$35.17 | 344.78 | 460.94 |
+| CSCO | 15 | 126.662 | 129.895 | +$48.50 | 116.98 | 146.02 |
+| PG | 11 | 171.68 | 173.51 | +$20.13 | 165.14 | 184.76 |
+
+- Positions: 3 of 5 slots, 2 free.
+- Looked wrong: nothing. Positions, orders and cash match log.md.
+- Sent the summary with notify.py (Telegram message id 100).
+
 ## 2026-12-21 (Mon, 9:21am New York, before the open): approve job
 
 - Stopped at step 1: today's morning entry (8:37am) lists nothing waiting for approval. Nothing checked on Telegram, nothing placed.
