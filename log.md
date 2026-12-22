@@ -1,5 +1,21 @@
 # log.md (newest entries at the top)
 
+## 2026-12-22 (Tue, 8:37am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. Nothing waiting for approval.
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. The run started at 8:37am, before the 9:25am cutoff.
+- Account PA35HKRDP (paper), ACTIVE, value $9,567.35 (pre-market prices), cash $4,150.13 (matches the 12-21 close job). Daily limit: last full trading day (Mon 2026-12-21) +0.31% ($9,595.96 to $9,625.45, portfolio history). Not hit.
+- Positions: AVGO 4, CSCO 15, PG 11 (3 of 5 slots, 2 free). Matches log.md. Open orders: each position has its stop (held) and target (new), gtc, same bracket group, checked in the per-symbol order list: AVGO 344.78 / 460.94, CSCO 116.98 / 146.02, PG 165.14 / 184.76. No other open orders, nothing submitted since the 12-18 replaces.
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-21, no warnings): 2 of 30 qualify, CSCO (close 131.50) and AVGO (close 399.79). Both already held, so both skipped. No new trades.
+- News on the held names (scanner): AVGO, 12-21 report of an agreement to guarantee part of OpenAI's financing for its custom chips; no earnings in the next 2 days for either. AVGO is about -3.9% pre-market (384.10 vs 399.79), still well above its stop 344.78.
+- Time limit (Alpaca calendar, buy day = day 0): at today's open PG (bought 11-17) is on day 24, CSCO and AVGO (bought 12-18) on day 2. All under 30, nothing to sell. PG's day 30 is the open on Thu 2026-12-31.
+- Looked wrong: nothing.
+- Sent the summary with notify.py (Telegram message id 102).
+
+### For the next run
+- Nothing for jobs/approve.md today: no trades are waiting for approval.
+- Post-open and close jobs: check the three brackets are still with Alpaca. PG time-limit sell is at the open on 2026-12-31 if neither exit hits first.
+
 ## 2026-12-21 (Mon, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: trading day, market open, closes 4:00pm. Next open Tue 2026-12-22 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,616.24, up $20.28 (+0.21%) today from $9,595.96. Cash $4,150.13. Daily limit (3%) not hit.
