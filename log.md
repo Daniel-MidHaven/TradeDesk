@@ -1,5 +1,26 @@
 # log.md (newest entries at the top)
 
+## 2026-12-23 (Wed, 9:21am New York, before the open): approve job
+
+- Mode: alert. Newest morning entry is today's, with DIS and AMZN waiting for approval (Telegram message id 105).
+- Clock: trading day, market closed, opens 9:30am. Checked at 9:21am.
+- `python3 check_approval.py --after-message-id 105` printed APPROVED.
+- Rechecked Alpaca: account PA35HKRDP (paper), ACTIVE, value $9,559.73, cash $4,150.13. Positions AVGO 4, CSCO 15, PG 11 (3 of 5, 2 free), as in log.md. Each still has its stop (held) and target (new), gtc, same bracket group: AVGO 344.78 / 460.94, CSCO 116.98 / 146.02, PG 165.14 / 184.76. No other open orders, no orders submitted since 12-22. Daily limit: last full trading day (Tue 2026-12-22) -0.49% in portfolio history, not hit. DIS and AMZN not held, both in stocks.txt. Cost about $3,760, under the cash.
+- Placed for the open, buy at the market, bracket, gtc:
+
+| Stock | Shares | Stop (est.) | Target (est.) | ATR(14) | Order id | client_order_id |
+| --- | --- | --- | --- | --- | --- | --- |
+| DIS | 14 | 126.62 | 143.21 | 2.77 | 3d44d218-a971-4fa3-a335-ecd9797a4826 | approve-2026-12-23-DIS |
+| AMZN | 7 | 257.08 | 304.34 | 7.88 | 99a059bc-b3aa-48ea-aea1-541600688d5b | approve-2026-12-23-AMZN |
+
+- Both accepted (pending_new), stop and target legs held.
+- Sent what was placed with notify.py (Telegram message id 107).
+- Looked wrong: nothing.
+
+### For the next run
+- Post-open job: check the DIS and AMZN fills and move each stop (2 x ATR) and target (4 x ATR) to the price paid, using the ATR above. Buy day (day 0) is 2026-12-23 for both.
+- After the fills there are 5 of 5 positions; no new trades until a slot frees up.
+
 ## 2026-12-23 (Wed, 8:37am New York, before the open): morning job
 
 - Mode: alert. Nothing placed. 2 trades waiting for approval (DIS, AMZN).
