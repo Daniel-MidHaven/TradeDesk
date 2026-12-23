@@ -1,5 +1,27 @@
 # log.md (newest entries at the top)
 
+## 2026-12-23 (Wed, 10:08am New York, market open): post-open job
+
+- Clock: trading day, market open, closes 4:00pm. Next open Thu 2026-12-24 9:30am (early close 1:00pm). Account PA35HKRDP (paper), ACTIVE, value $9,651.40 (up $72.87, +0.76% today from $9,578.53), cash $367.80. Daily limit (3%) not hit.
+- Orders placed today (approve job): AMZN bracket 99a059bc-b3aa-48ea-aea1-541600688d5b filled 7 @ 271.59 at 9:30am; DIS bracket 3d44d218-a971-4fa3-a335-ecd9797a4826 filled 14 @ 134.371429 at 9:32am. Cash check: $4,150.13 - $1,901.13 - $1,881.20 = $367.80, matches Alpaca. Nothing to cancel.
+- Bought today: moved each one's exits to the price paid with the ATR from the morning entry. Alpaca accepted all four replaces, gtc, same bracket groups:
+  - DIS (ATR 2.77, group 32cdf9bb-39c1-408e-aa5e-ab2eba9478d3): stop 134.3714 - 5.54 = 128.83 (was 126.62), new id 9ccecf21-476a-40f7-a437-8cd830db8621 (held); target 134.3714 + 11.08 = 145.45 (was 143.21), new id 9d04bb0a-8fc0-4e7a-a6d4-d63f1b52669d (new).
+  - AMZN (ATR 7.88, group 7ca1199f-2d6d-44e9-a655-29891ecc620b): stop 271.59 - 15.76 = 255.83 (was 257.08), new id 42cfd48c-0e51-486c-9038-56ed1ea2a087 (held); target 271.59 + 31.52 = 303.11 (was 304.34), new id 9b23c7eb-f1c6-4b97-844e-bf8dfd56adf1 (new).
+- Sold today: nothing. Time limit (Alpaca calendar, buy day = day 0): at today's open PG is on day 25, CSCO and AVGO on day 3, DIS and AMZN on day 0. All under 30. PG's day 30 is the open on Thu 2026-12-31.
+- AVGO, CSCO and PG still have both exits with Alpaca, gtc, same bracket groups (checked in the full per-symbol order list: stop held, target new).
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| AMZN | 7 | 271.59 | 272.00 | +$2.87 | 255.83 | 303.11 |
+| AVGO | 4 | 383.4975 | 396.287 | +$51.16 | 344.78 | 460.94 |
+| CSCO | 15 | 126.662 | 132.26 | +$83.97 | 116.98 | 146.02 |
+| DIS | 14 | 134.371429 | 134.47 | +$1.38 | 128.83 | 145.45 |
+| PG | 11 | 171.68 | 175.27 | +$39.49 | 165.14 | 184.76 |
+
+- Positions: 5 of 5 slots, none free. No new trades until a slot frees up.
+- Looked wrong: nothing. Positions, orders and cash match log.md plus today's two fills.
+- Sent the summary with notify.py (Telegram message id 109). Message id 108 was a stray "--help" text sent by mistake while checking notify.py's usage; the summary tells the user to ignore it.
+
 ## 2026-12-23 (Wed, 9:21am New York, before the open): approve job
 
 - Mode: alert. Newest morning entry is today's, with DIS and AMZN waiting for approval (Telegram message id 105).
