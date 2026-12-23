@@ -1,5 +1,32 @@
 # log.md (newest entries at the top)
 
+## 2026-12-23 (Wed, 8:37am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. 2 trades waiting for approval (DIS, AMZN).
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. The run started at 8:37am, before the 9:25am cutoff. Note: Thu 12-24 closes early (1:00pm), Fri 12-25 is a holiday.
+- Account PA35HKRDP (paper), ACTIVE, value $9,571.32 (pre-market prices), cash $4,150.13 (matches the 12-22 close job). Daily limit: last full trading day (Tue 2026-12-22) -0.49% ($9,625.45 to $9,578.53, portfolio history). Not hit.
+- Positions: AVGO 4, CSCO 15, PG 11 (3 of 5 slots, 2 free). Matches log.md. Open orders: each position has its stop (held) and target (new), gtc, same bracket group, checked in the per-symbol order list: AVGO 344.78 / 460.94, CSCO 116.98 / 146.02, PG 165.14 / 184.76. No other open orders, no orders submitted since 12-22.
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-22, no warnings; rerun by the main session, same result): 2 of 30 qualify, DIS (close 132.15 vs 55-day high 132.14, 200-day avg 105.51, 6-mo +32.7%) and AMZN (close 272.83 vs 55-day high 270.87, 200-day avg 250.29, 6-mo +16.5%). Neither held; both fit in the 2 free slots. Cost about $3,760, cash $4,150.13.
+- Both in stocks.txt. DIS only just clears its 55-day high (by $0.01), but it qualifies under rules.md.
+- Time limit (Alpaca calendar, buy day = day 0): at today's open PG (bought 11-17) is on day 25, CSCO and AVGO (bought 12-18) on day 3. All under 30, nothing to sell. PG's day 30 is the open on Thu 2026-12-31.
+- Looked wrong: nothing.
+- Sent the trades with notify.py (Telegram message id 105).
+
+### Waiting for approval
+Telegram message id: 105
+Only counts before the open on Wed 2026-12-23 (9:30am New York). If not approved by then, drop them.
+Size is 20% of $9,571.32 = $1,914.26 per trade, whole shares. Stop (2 x ATR) and target (4 x ATR) are estimates from the last close; the post-open job moves them to the price actually paid.
+
+| Stock | Shares | Last close | About | ATR(14) | Stop (est.) | Target (est.) | 6-mo gain | News |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DIS | 14 | 132.15 | $1,850 | 2.77 | 126.62 | 143.21 | +32.7% | No earnings in the next 2 days (Alpaca news only). "Avengers: Doomsday" record $365M opening weekend (12-21). BofA target $135 to $195 (12-15). This morning: Goldman target to $155; Needham items conflict (Buy/$160 vs Neutral). |
+| AMZN | 7 | 272.83 | $1,910 | 7.88 | 257.08 | 304.34 | +16.5% | No earnings in the next 2 days (Alpaca news only). No specific reason for the move. 12-21: X-energy/Vistra nuclear deal, ~$5B Blackstone data center deal. This morning: Rosenblatt target $335 to $360. |
+
+### For the next run
+- jobs/approve.md: check for "Take it." after Telegram message id 105. Recheck the account, positions and open orders before placing. Only before 9:30am.
+- If placed, the post-open job must check the fills and move each stop and target to the price paid, using the ATR above.
+- Post-open and close jobs: check the three existing brackets are still with Alpaca. PG time-limit sell is at the open on 2026-12-31 if neither exit hits first.
+
 ## 2026-12-22 (Tue, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: trading day, market open, closes 4:00pm. Next open Wed 2026-12-23 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,569.80, down $55.65 (-0.58%) today from $9,625.45. Cash $4,150.13. Daily limit (3%) not hit.
