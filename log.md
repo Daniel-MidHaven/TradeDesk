@@ -1,5 +1,20 @@
 # log.md (newest entries at the top)
 
+## 2026-12-24 (Thu, 8:37am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. Nothing waiting for approval: no free slots.
+- Clock: today is a trading day (calendar: open 9:30, early close 13:00). Market closed, opens 9:30am. Run started 8:37am, before the 9:25am cutoff. Fri 12-25 is a holiday; next trading day Mon 12-28.
+- Account PA35HKRDP (paper), ACTIVE, value $9,694.70 (pre-market prices), cash $367.79 (matches the 12-23 close job). Daily limit: last full trading day (Wed 2026-12-23) +0.86% ($9,578.53 to $9,661.01, portfolio history). Not hit.
+- Positions: AMZN 7, AVGO 4, CSCO 15, DIS 14, PG 11 (5 of 5 slots, none free). Matches log.md. Each has its stop (held) and target (new), gtc, same bracket group, checked in the nested order list: AMZN 255.83 / 303.11, AVGO 344.78 / 460.94, CSCO 116.98 / 146.02, DIS 128.83 / 145.45, PG 165.14 / 184.76. No other open orders, no orders submitted since the 12-23 post-open replaces.
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-23, no warnings): 3 of 30 qualify. DIS (close 134.94, 6-mo +39.8%) and AMZN (273.24, +20.4%) are already held, so they're skipped. V (close 440.76 vs 55-day high 439.72, 200-day avg 360.17, 6-mo +33.8%, ATR 7.76) qualifies, but no slot is free (5-position limit), so it's skipped too.
+- Time limit (Alpaca calendar, buy day = day 0): at today's open PG is on day 26, CSCO and AVGO on day 4, DIS and AMZN on day 1. All under 30, nothing to sell. PG's day 30 is the open on Thu 2026-12-31.
+- Looked wrong: nothing.
+- Sent the summary with notify.py (Telegram message id 111).
+
+### For the next run
+- No approvals pending; approve job has nothing to place today.
+- Next trading day is Mon 2026-12-28. PG must be sold at the open on Thu 2026-12-31 (day 30) if still held.
+
 ## 2026-12-23 (Wed, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: trading day, market open, closes 4:00pm. Next open Thu 2026-12-24 9:30am (early close 1:00pm); Fri 12-25 is a holiday. Account PA35HKRDP (paper), ACTIVE, value $9,663.12, up $84.59 (+0.88%) today from $9,578.53. Cash $367.80. Daily limit (3%) not hit.
