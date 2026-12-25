@@ -1,5 +1,35 @@
 # log.md (newest entries at the top)
 
+## Lessons (weekly review, 2026-12-25, week of 2026-12-21 to 12-24; the next runs read this)
+
+- Week result: account $9,595.96 (Fri 12-18 close, portfolio history) to $9,728.40 (Thu 12-24 close): +$132.44, +1.38%. Second up week in a row. Daily: +0.31%, -0.49%, +0.86%, +0.70% (12-24 early close; Fri 12-25 holiday). No day near the 3% limit. Since the start: $10,000.00 to $9,728.40, -2.72% (was -4.15% a week ago).
+- Closed trades this week (from Alpaca fills): none. No stop, target or time limit was hit. Since the start still 1 of 10 wins, realized -$556.98 plus the $30 COST dividend. Fees this week: one $0.01 CAT fee (12-23).
+- Bought this week: AMZN 7 @ 271.59 and DIS 14 @ 134.371429 (12-23, approved on Telegram, brackets gtc). Open now, all 5 slots full, cash $367.79:
+  - AMZN +$18.34, AVGO +$59.53, CSCO +$98.52, DIS +$26.58, PG +$52.91 = +$255.88 unrealized. All five are in profit. Every position has its stop and target with Alpaca (checked by every job this week; targets gtc in the open order list today).
+- Backtest comparison: nothing closed this week, so no new win rate, average win or average loss. The comparison from 12-18 still holds (live 1 of 10 vs backtest 44.7% in trades.csv, 38.6% in the replay; inside streaks the 5-year test already had).
+- Fills vs plan (morning plan = last close; backtest buys at the next open; open is the IEX daily bar, approximate):
+  - AMZN: planned 272.83, paid 271.59 (-0.45%); IEX open 273.005, so -0.52% below the open. One fill at 9:30:49.
+  - DIS: planned 132.15, paid 134.3714 (+1.68%); IEX open 133.285, so +0.81% above the open. Two lots: 4 @ 134.05 at 9:31:02, 10 @ 134.50 at 9:32:23, while the price ran up. Same pattern as CSCO on 12-18: a market order that fills in lots in the first minutes pays more when the stock gaps up and keeps rising.
+  - Across 15 buys the fill averages about +0.20% above the open (was +0.21% over 13). Still a small, steady cost vs the backtest.
+  - DIS cleared its 55-day high by only $0.01 on the 12-22 close; it then gapped up 0.9% and is +1.4% since. One example, not a pattern.
+- Exits: the post-open job moved DIS and AMZN's stop and target to the price paid the same morning, as designed. Nothing sold, so no exit slippage to measure.
+- Slots: V qualified on 12-24 (6-mo +33.8%) but was skipped because all 5 slots were full and cash is $367.79. The 5-position limit is now what decides entries. The backtest uses the same limit, so this is expected, not a fault.
+- Concentration: book is AMZN and DIS (consumer discretionary / media), AVGO and CSCO (tech hardware), PG (staples). No two names stopped out together this week; AVGO and CSCO both rose. Still watch AVGO/CSCO as one bet.
+- Time limit: rules.md now spells out the counting method (Alpaca calendar, buy day = day 0, first open on day 30 or later). All jobs this week used it and agreed. **PG (bought 11-17) is on day 27 at the Mon 12-28 open; sell PG at the open on Thu 2026-12-31 (day 30) if neither exit hits first.** CSCO and AVGO (12-18): day 30 = the open on Wed 2027-02-03. DIS and AMZN (12-23): day 30 = the open on Mon 2027-02-08 (estimate; jobs should recount with Alpaca's calendar).
+- Process: every job ran on schedule, including both holiday runs on 12-25, which correctly did nothing. Positions, orders and cash matched log.md every day ($4,150.13 - $1,901.13 - $1,881.20 = $367.80, then -$0.01 CAT fee = $367.79). The approval flow worked (DIS, AMZN on 12-23). One slip: Telegram message id 108 was a stray "--help" text sent while checking notify.py; jobs should not run notify.py just to see its usage. Nothing else looked wrong.
+
+## Proposed changes (weekly review 2026-12-25; the user decides; any change is backtested first; rules.md not edited)
+
+- Time limit wording: done. rules.md already has the counting method proposed on 12-18. Nothing more needed.
+- Still open, unchanged (one backtest run over trades.csv's 5 years can cover all three):
+  - Size by risk: shares = 1% of the account / (2 x ATR), whole shares, capped at 20% per trade.
+  - Sector cap: at most 2 open positions per narrow group (staples, payments, chips/hardware).
+  - Add about +0.2% to entry prices in the backtest (fills average +0.20% over the open across 15 buys).
+- New, to test only: with all 5 slots full and qualifying stocks skipped (V on 12-24), check in the backtest how often a full book blocks a breakout, and whether those skipped trades did better or worse than the ones held. Reason: it shows whether the 5-position limit costs return or just limits risk. No change proposed until that is tested.
+- No change proposed to the entry, stop or target. No closed trades this week to argue either way.
+
+- Weekly review summary sent with notify.py (Telegram message id 115). Nothing placed, changed or cancelled.
+
 ## 2026-12-25 (Fri, 10:08am New York, market closed): post-open job
 
 - Not a trading day: Alpaca's calendar has no session on 2026-12-25 (Christmas holiday) and the clock shows the market closed. Next open Mon 2026-12-28 9:30am.
