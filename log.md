@@ -1,5 +1,10 @@
 # log.md (newest entries at the top)
 
+## 2026-12-25 (Fri, 10:08am New York, market closed): post-open job
+
+- Not a trading day: Alpaca's calendar has no session on 2026-12-25 (Christmas holiday) and the clock shows the market closed. Next open Mon 2026-12-28 9:30am.
+- Checked no fills, moved no exits, sold nothing. Changed nothing, as the scheduled task says.
+
 ## 2026-12-25 (Fri, 8:37am New York, market closed): morning job
 
 - Not a trading day: Alpaca's calendar has no session on 2026-12-25 (Christmas holiday) and the clock shows the market closed. Next open Mon 2026-12-28 9:30am.
