@@ -1,5 +1,20 @@
 # log.md (newest entries at the top)
 
+## 2026-12-28 (Mon, 8:38am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. Nothing waiting for approval: no free slots.
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. Run started 8:37am, before the 9:25am cutoff.
+- Account PA35HKRDP (paper), ACTIVE, value $9,698.74 (pre-market prices), cash $367.79 (matches log.md). Daily limit: last full trading day (Thu 2026-12-24, early close) +0.70% ($9,661.01 to $9,728.40, portfolio history). Not hit.
+- Positions: AMZN 7, AVGO 4, CSCO 15, DIS 14, PG 11 (5 of 5 slots, none free). Matches log.md. Each has its stop (held) and target (new), gtc, same bracket group, checked in the full per-symbol order list: AMZN 255.83 / 303.11, AVGO 344.78 / 460.94, CSCO 116.98 / 146.02, DIS 128.83 / 145.45, PG 165.14 / 184.76. No other open orders, no orders submitted since the 12-23 post-open replaces.
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-24, no warnings): 5 of 30 qualify. DIS, CSCO and AMZN are already held, so they're skipped. MA (close 685.49, 6-mo +37.8%, ATR 12.15) and V (447.41, +33.6%, ATR 7.69) qualify, but no slot is free (5-position limit), so they're skipped too. News for MA and V: no earnings in the next 2 days mentioned; MA named among companies hit by a wave of cyberattacks (12-19 item).
+- Time limit (Alpaca calendar, buy day = day 0): at today's open PG is on day 27, CSCO and AVGO on day 5, DIS and AMZN on day 2. All under 30, nothing to sell. PG's day 30 is the open on Thu 2026-12-31.
+- Looked wrong: nothing.
+- Sent the summary with notify.py (Telegram message id 116).
+
+### For the next run
+- No approvals pending; approve job has nothing to place today.
+- PG must be sold at the open on Thu 2026-12-31 (day 30) if still held.
+
 ## Lessons (weekly review, 2026-12-25, week of 2026-12-21 to 12-24; the next runs read this)
 
 - Week result: account $9,595.96 (Fri 12-18 close, portfolio history) to $9,728.40 (Thu 12-24 close): +$132.44, +1.38%. Second up week in a row. Daily: +0.31%, -0.49%, +0.86%, +0.70% (12-24 early close; Fri 12-25 holiday). No day near the 3% limit. Since the start: $10,000.00 to $9,728.40, -2.72% (was -4.15% a week ago).
