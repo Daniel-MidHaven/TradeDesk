@@ -1,5 +1,9 @@
 # log.md (newest entries at the top)
 
+## 2026-12-28 (Mon, 9:21am New York, before the open): approve job
+
+- Stopped at step 1: today's morning entry (8:38am) lists nothing under "Waiting for approval" (no free slots, 5 of 5 positions). Nothing checked on Telegram, nothing placed.
+
 ## 2026-12-28 (Mon, 8:38am New York, before the open): morning job
 
 - Mode: alert. Nothing placed. Nothing waiting for approval: no free slots.
