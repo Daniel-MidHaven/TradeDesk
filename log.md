@@ -1,5 +1,24 @@
 # log.md (newest entries at the top)
 
+## 2026-12-28 (Mon, 3:37pm New York, market open, closes 4:00pm): close job
+
+- Clock: today is a trading day (calendar: open 9:30, close 16:00), market still open at 3:37pm. Next open Tue 2026-12-29 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,704.92, down $23.48 (-0.24%) today from $9,728.40. Cash $367.79 (matches log.md). Daily limit (3%) not hit.
+- Bought today: nothing. Sold today: nothing. No orders submitted today (order list since 12-28 is empty); none since the 12-23 post-open replaces.
+- Every position still has both exits with Alpaca, gtc, same bracket group (checked in the full per-symbol order list: stop held, target new). Nothing changed.
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| AMZN | 7 | 271.59 | 274.19 | +$18.20 | 255.83 | 303.11 |
+| AVGO | 4 | 383.4975 | 403.275 | +$79.11 | 344.78 | 460.94 |
+| CSCO | 15 | 126.662 | 131.98 | +$79.77 | 116.98 | 146.02 |
+| DIS | 14 | 134.371429 | 135.18 | +$11.32 | 128.83 | 145.45 |
+| PG | 11 | 171.68 | 175.68 | +$44.00 | 165.14 | 184.76 |
+
+- Unrealized total +$232.40 (prices at 3:37pm, before the close). Positions: 5 of 5 slots, none free.
+- Time limit (Alpaca calendar, buy day = day 0): at the next open (Tue 12-29) PG is on day 28, CSCO and AVGO on day 6, DIS and AMZN on day 3. None reach 30, nothing for the post-open job to sell. PG's day 30 is the open on Thu 2026-12-31.
+- Looked wrong: nothing. Positions, orders and cash match log.md.
+- Sent the summary with notify.py (Telegram message id 118).
+
 ## 2026-12-28 (Mon, 10:08am New York, market open): post-open job
 
 - Clock: trading day, market open, closes 4:00pm. Account PA35HKRDP (paper), ACTIVE, value $9,683.76, down $44.64 (-0.46%) today from $9,728.40. Cash $367.79 (matches log.md). Daily limit (3%) not hit.
