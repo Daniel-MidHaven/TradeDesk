@@ -7,7 +7,7 @@
 - Account PA35HKRDP (paper), ACTIVE, value $9,684.82 (pre-market prices), cash $367.79 (matches log.md). Daily limit: last full trading day (Mon 2026-12-28) -0.20% ($9,728.40 to $9,708.60, portfolio history). Not hit.
 - Positions: AMZN 7, AVGO 4, CSCO 15, DIS 14, PG 11 (5 of 5 slots, none free). Matches log.md. Each has its stop (held) and target (new), gtc, same bracket group, checked in the full per-symbol order list: AMZN 255.83 / 303.11, AVGO 344.78 / 460.94, CSCO 116.98 / 146.02, DIS 128.83 / 145.45, PG 165.14 / 184.76. No other open orders, no orders submitted since the 12-23 post-open replaces.
 - Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-28, no warnings): 2 of 30 qualify. AVGO is already held, so it's skipped. MCD (close 287.81, 55-day high 287.52, 6-mo +9.2%, ATR 4.66) qualifies, but no slot is free (5-position limit), so it's skipped too. News: no specific reason for either move; no earnings in the next 2 days found in Alpaca news (no earnings calendar checked). AVGO named as affected by the AI chip export bill (12-28 item).
-- Time limit (Alpaca calendar, buy day = day 0): at today's open PG is on day 29, CSCO and AVGO on day 6, DIS and AMZN on day 3. All under 30, nothing to sell. PG's day 30 is the open on Thu 2026-12-31.
+- Time limit (Alpaca calendar, buy day = day 0): at today's open PG is on day 28, CSCO and AVGO on day 6, DIS and AMZN on day 3. All under 30, nothing to sell. PG's day 30 is the open on Thu 2026-12-31.
 - Looked wrong: nothing.
 - Sent the summary with notify.py (Telegram message id 119).
 
