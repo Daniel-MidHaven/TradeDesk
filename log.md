@@ -1,5 +1,25 @@
 # log.md (newest entries at the top)
 
+## 2026-12-30 (Wed, 10:08am New York, market open): post-open job
+
+- Clock: trading day (calendar: open 9:30, close 16:00), market open, closes 4:00pm. Account PA35HKRDP (paper), ACTIVE, value $9,776.29, up $48.99 (+0.50%) today from $9,727.30. Cash $367.79 (matches log.md). Daily limit (3%) not hit.
+- Orders placed today: none (morning and approve jobs placed nothing). No orders submitted since the 12-23 post-open replaces. Nothing to check or cancel.
+- Bought today: nothing, so no exits to move. Sold today: nothing.
+- Time limit (Alpaca calendar, buy day = day 0): at today's open PG is on day 29, CSCO and AVGO on day 7, DIS and AMZN on day 4. All under 30, nothing to sell. PG's day 30 is the open on Thu 2026-12-31 (calendar confirms 12-31 is a full trading day).
+- Every position still has both exits with Alpaca, gtc, same bracket group (checked in the full per-symbol order list: stop held, target new).
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| AMZN | 7 | 271.59 | 273.94 | +$16.45 | 255.83 | 303.11 |
+| AVGO | 4 | 383.4975 | 399.095 | +$62.39 | 344.78 | 460.94 |
+| CSCO | 15 | 126.662 | 138.08 | +$171.27 | 116.98 | 146.02 |
+| DIS | 14 | 134.371429 | 135.58 | +$16.92 | 128.83 | 145.45 |
+| PG | 11 | 171.68 | 175.02 | +$36.74 | 165.14 | 184.76 |
+
+- Unrealized total +$303.77. Positions: 5 of 5 slots, none free.
+- Looked wrong: nothing. Positions, orders and cash match log.md. Changed nothing.
+- Sent the summary with notify.py (Telegram message id 123).
+
 ## 2026-12-30 (Wed, 9:21am New York, before the open): approve job
 
 - Stopped at step 1: today's morning entry (8:38am) lists nothing under "Waiting for approval" (no free slots, 5 of 5 positions). Nothing checked on Telegram, nothing placed.
