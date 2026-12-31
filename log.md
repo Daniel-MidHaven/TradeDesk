@@ -1,5 +1,20 @@
 # log.md (newest entries at the top)
 
+## 2026-12-31 (Thu, 8:38am New York, before the open): morning job
+
+- Mode: alert. Nothing placed. Nothing waiting for approval: the only qualifier is already held, and no slot is free.
+- Clock: today is a trading day (calendar: open 9:30, close 16:00). Market closed, opens 9:30am. Run started 8:37am, before the 9:25am cutoff. Next trading day after today: Mon 2027-01-04 (01-01 holiday).
+- Account PA35HKRDP (paper), ACTIVE, value $9,666.72 (pre-market prices), cash $367.79 (matches log.md). Daily limit: last full trading day (Wed 2026-12-30) -0.21% ($9,727.30 to $9,706.52, portfolio history). Not hit.
+- Positions: AMZN 7, AVGO 4, CSCO 15, DIS 14, PG 11 (5 of 5 slots, none free). Matches log.md. Each has its stop (held) and target (new), gtc, same bracket group, checked in the full per-symbol order list: AMZN 255.83 / 303.11, AVGO 344.78 / 460.94, CSCO 116.98 / 146.02, DIS 128.83 / 145.45, PG 165.14 / 184.76. No other open orders, no orders submitted since the 12-23 post-open replaces.
+- Scan (scanner sub-agent, `python3 scan.py --live`, prices as of the close on 2026-12-30, no warnings): 1 of 30 qualifies, CSCO (close 137.38, 55-day high 134.95, 200-day SMA 107.05, 6-mo +18.3%, ATR 4.25). CSCO is already held, so it's skipped. News: no specific reason for the move; no earnings in the next 2 days found in Alpaca news (no earnings calendar checked).
+- Time limit (Alpaca calendar, buy day = day 0): at today's open PG is on day 30, so the post-open job must sell PG (11 shares) and cancel its stop and target. CSCO and AVGO are on day 8, DIS and AMZN on day 5.
+- Looked wrong: nothing.
+- Sent the summary with notify.py (Telegram message id 125).
+
+### For the next run
+- No approvals pending; the approve job has nothing to place today.
+- Post-open job: sell PG (11 shares) at the open (day 30) and cancel its stop and target. That frees one slot for the Mon 2027-01-04 morning run.
+
 ## 2026-12-30 (Wed, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: today is a trading day (calendar: open 9:30, close 16:00), market still open at 3:37pm. Next open Thu 2026-12-31 9:30am. Account PA35HKRDP (paper), ACTIVE, value $9,700.15, down $27.15 (-0.28%) today from $9,727.30. Cash $367.79 (matches log.md). Daily limit (3%) not hit.
