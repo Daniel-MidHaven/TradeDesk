@@ -1,5 +1,28 @@
 # log.md (newest entries at the top)
 
+## 2026-12-31 (Thu, 10:08am New York, market open): post-open job
+
+- Clock: trading day (calendar: open 9:30, close 16:00), market open, closes 4:00pm. Next open Mon 2027-01-04 (01-01 holiday). Account PA35HKRDP (paper), ACTIVE, value $9,643.71 at the start, down $62.81 (-0.65%) today from $9,706.52. Cash $367.79 (matches log.md). Daily limit (3%) not hit.
+- Orders placed today by the morning and approve jobs: none. No orders submitted since the 12-23 post-open replaces. Nothing to check or cancel.
+- Bought today: nothing, so no exits to move.
+- Time limit (Alpaca calendar, buy day = day 0): PG (bought 2026-11-17) is on day 30 at today's open, so it was sold:
+  - Cancelled its target (limit 184.76, id c96e2bc1) and stop (165.14, id d9e53127). Both show as canceled in Alpaca (15:08:29 UTC). PG still showed 11 shares, 11 available.
+  - Sold 11 PG at the market, time in force day (client id postopen-2026-12-31-PG-timelimit, id 56eeef87). Filled 11 at 172.89 (15:08:43 UTC). Paid 171.68, so +$13.31 (+0.70%).
+  - PG is no longer in the positions list. Cash went from $367.79 to $2,269.58 (+$1,901.79 = 11 x 172.89), matches.
+- Others: CSCO and AVGO on day 8, DIS and AMZN on day 5. Nothing else to sell.
+- Every remaining position still has both exits with Alpaca, gtc, same bracket group (stop held, target new):
+
+| Stock | Shares | Paid | Now | Unrealized | Stop (held) | Target (new) |
+| --- | --- | --- | --- | --- | --- | --- |
+| AMZN | 7 | 271.59 | 269.90 | -$11.83 | 255.83 | 303.11 |
+| AVGO | 4 | 383.4975 | 391.08 | +$30.33 | 344.78 | 460.94 |
+| CSCO | 15 | 126.662 | 136.39 | +$145.92 | 116.98 | 146.02 |
+| DIS | 14 | 134.371429 | 133.725 | -$9.05 | 128.83 | 145.45 |
+
+- Unrealized total +$155.37. Account after the sale $9,641.20 (-0.67% today), cash $2,269.58. Positions: 4 of 5, one slot free for the Mon 2027-01-04 morning run.
+- Looked wrong: nothing. Positions, orders and cash matched log.md before acting.
+- Sent the summary with notify.py (Telegram message id 126).
+
 ## 2026-12-31 (Thu, 9:21am New York, before the open): approve job
 
 - Stopped at step 1: today's morning entry (8:38am) lists nothing under "Waiting for approval" (CSCO qualified but is already held; 5 of 5 slots taken). Nothing checked on Telegram, nothing placed.
