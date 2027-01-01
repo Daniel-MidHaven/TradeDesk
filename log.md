@@ -1,5 +1,11 @@
 # log.md (newest entries at the top)
 
+## 2027-01-01 (Fri, 8:37am New York, market closed): morning job
+
+- Not a trading day: Alpaca's calendar has no session on 2027-01-01 (New Year's Day holiday) and the clock shows the market closed. Next open Mon 2027-01-04 9:30am.
+- Placed nothing, ran no scan, nothing waiting for approval, nothing sent. Stopped here as the scheduled task says.
+- For the next run: the Mon 01-04 morning job runs as usual. Positions unchanged since the 12-31 close job (4 of 5, one slot free).
+
 ## 2026-12-31 (Thu, 3:37pm New York, market open, closes 4:00pm): close job
 
 - Clock: today is a trading day (calendar: open 9:30, close 16:00), market still open at 3:37pm. Next open Mon 2027-01-04 9:30am (01-01 holiday). Account PA35HKRDP (paper), ACTIVE, value $9,587.72, down $118.80 (-1.22%) today from $9,706.52. Cash $2,269.58 (matches log.md). Daily limit (3%) not hit.
