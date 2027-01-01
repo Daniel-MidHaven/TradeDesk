@@ -1,5 +1,41 @@
 # log.md (newest entries at the top)
 
+## Lessons (weekly review, 2027-01-01, week of 2026-12-28 to 12-31; the next runs read this)
+
+- Week result: account $9,728.40 (Thu 12-24 close, portfolio history) to $9,585.40 (Thu 12-31 close): -$143.00, -1.47%. Down after two up weeks. Daily: -0.20%, +0.19%, -0.21%, -1.25% (12-31: all four held names fell; the PG sale itself was +$13.31; Fri 01-01 holiday). No day near the 3% limit. Since the start: $10,000.00 to $9,585.40, -4.15%.
+- Closed trades this week (from Alpaca fills): 1, a time limit exit, not a stop or target.
+  - PG 11: paid 171.68 (11-17), sold 172.89 (12-31, market order at 10:08am, day 30): +$13.31, +0.70%. A win, but a small one. It spent 30 trading days without reaching either the stop (165.14) or the target (184.76).
+  - Fees: $0.01 CAT + $0.04 REG on the PG sale (posted 01-01 UTC, after the close job). That's why cash is $2,269.53 in Alpaca and not the $2,269.58 the close job logged. Reconciled: $2,269.58 - $0.05 = $2,269.53. **The next jobs should expect $2,269.53.**
+- Since the start: 2 of 11 wins (18%). Realized -$543.67, plus the $30 COST dividend. Avg win +5.16% (+9.62% DIS, +0.70% PG), avg loss -5.04% (unchanged).
+- Backtest comparison (breakout, closed trades only):
+  - 5-year trades.csv: 378 trades, 44.7% wins, avg win +7.99%, avg loss -4.73%. 13.8% of trades end at the time limit, averaging +2.37% (median +1.42%, 79% positive).
+  - One-year replay: 83 trades, 38.6% wins, avg win +8.56%, avg loss -4.79%. 12.0% end at the time limit, averaging +0.98% (median +0.68%, 60% positive).
+  - PG's +0.70% is a normal time limit result, close to the replay's median. Time limit exits drag down the average win: mixing them with target hits lowers the live "avg win" (now +5.16%), so compare target wins and time limit wins separately from here on.
+  - Live 2 of 11 is still well below the backtest, but the gap is narrowing and it is still within the losing streaks the 5-year test already had (see the 12-18 Lessons).
+- Fills vs plan:
+  - No buys this week, so no new entry fills. Across 15 buys the entries still average about +0.20% above the open.
+  - **PG time limit exit: the rule and the backtest sell at the open, but the post-open job sold at 10:08am.** IEX open 173.41, sold 172.89: -0.30% (-$5.72) compared with selling at the open. PG drifted down after the open (1-min bars: 173.41 at 9:30 to 172.9 by 9:32). One trade, and it could just as well have gone the other way, but the wait is a difference from the backtest, not random noise. See Proposed changes.
+  - Fill quality on the sale itself was fine: 11 shares in four lots within 3 seconds, all at 172.89.
+- Exits held: every open position has its stop (held) and target (new), gtc, same bracket group, checked today in the per-symbol order list: AMZN 255.83 / 303.11, AVGO 344.78 / 460.94, CSCO 116.98 / 146.02, DIS 128.83 / 145.45. Alpaca's gtc legs expire after 90 days (CSCO/AVGO 2027-03-18, AMZN/DIS 2027-03-23). All four time limits come before that, so no action is needed, but a position held longer than ~90 days would lose its exits without warning.
+- Open now (12-31 close): AMZN -$10.99, AVGO +$13.41, CSCO +$114.72, DIS -$17.52 = +$99.62 unrealized (was +$255.88 a week ago). 4 of 5 slots, one free for the Mon 01-04 morning run. Cash $2,269.53 covers one 20% position (~$1,917).
+- Slots: a full book skipped MCD (12-28 and 12-29), MA and V (12-28) this week. That fits with last week's open question about what the 5-position limit costs. MCD was skipped twice, MA and V are both card payments (and they stopped out together on 12-15), so a sector cap would also have kept only one of MA and V.
+- Concentration: AVGO and CSCO (tech hardware) both fell on 12-31 (-1.4% and -2.1% from 12-30); no stops close. Still treat them as one bet.
+- Time limit (Alpaca calendar, buy day = day 0): PG was sold on day 30 as counted by every job, and the close, morning and post-open jobs all agreed all week. Next ones: CSCO and AVGO (12-18) day 30 = the open on Wed 2027-02-03. DIS and AMZN (12-23) day 30 = the open on Mon 2027-02-08 (jobs should recount with Alpaca's calendar, 2027 holidays included: 01-18 MLK Day, 02-15 Presidents Day).
+- Process: every job ran on schedule, including three holiday runs on 01-01 that correctly did nothing. Positions, orders and cash matched log.md every day. The only gap was the $0.05 in fees posted after the close job. No stray Telegram messages this week. Nothing else looked wrong.
+
+## Proposed changes (weekly review 2027-01-01; the user decides; any change is backtested first; rules.md not edited)
+
+- New: **sell time limit exits at the open, as the rule and backtest already say**, instead of at the 10:08am post-open run. Option: the morning job (before 9:28am) cancels the stop and target of a position on day 30 and places a market-on-open sell (Alpaca time in force "opg"). Reason: the backtest assumes the open price; PG's 38-minute wait cost -0.30%. Risk: between cancelling the exits and the open the position has no stop, which is a short gap before the open. This changes only the execution, not the rule, so the backtest already matches; but look at it first: collect more time limit exits (CSCO/AVGO 02-03, DIS/AMZN 02-08) and compare open vs 10:08am prices before changing the jobs.
+- New, record-keeping only: the close job should also check FEE activities for the day (they post to Alpaca after the close, around 8pm New York), so the next morning's cash check isn't off by a few cents.
+- Still open, unchanged (one backtest run over trades.csv's 5 years can cover all of these):
+  - Size by risk: shares = 1% of the account / (2 x ATR), whole shares, capped at 20% per trade.
+  - Sector cap: at most 2 open positions per narrow group (staples, payments, chips/hardware).
+  - Add about +0.2% to entry prices in the backtest (fills average +0.20% over the open across 15 buys), and a cost for time limit exits if they stay at 10:08am.
+  - How often a full book blocks a breakout, and whether the skipped trades did better or worse (MCD, MA, V skipped this week).
+- No change proposed to the entry, stop, target or the 30-day limit. PG's time limit result matched the backtest's typical one.
+
+- Weekly review summary sent with notify.py (Telegram message id 128). Nothing placed, changed or cancelled.
+
 ## 2027-01-01 (Fri, 3:37pm New York, market closed): close job
 
 - Not a trading day: Alpaca's calendar has no session on 2027-01-01 (New Year's Day holiday) and the clock shows the market closed. Next open Mon 2027-01-04 9:30am.
