@@ -1,5 +1,10 @@
 # log.md (newest entries at the top)
 
+## 2027-01-01 (Fri, 3:37pm New York, market closed): close job
+
+- Not a trading day: Alpaca's calendar has no session on 2027-01-01 (New Year's Day holiday) and the clock shows the market closed. Next open Mon 2027-01-04 9:30am.
+- Checked nothing further, changed nothing, sent nothing. Stopped here as the scheduled task says.
+
 ## 2027-01-01 (Fri, 10:08am New York, market closed): post-open job
 
 - Not a trading day: Alpaca's calendar has no session on 2027-01-01 (New Year's Day holiday) and the clock shows the market closed. Next open Mon 2027-01-04 9:30am.
